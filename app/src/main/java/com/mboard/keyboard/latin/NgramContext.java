@@ -132,53 +132,6 @@ public class NgramContext {
         return new NgramContext(mMaxPrevWordCount, prevWordsInfo);
     }
 
-
-    /**
-     * Extracts the previous words context.
-     *
-     * @return a String with the previous words separated by white space.
-     */
-    public String extractPrevWordsContext() {
-        final ArrayList<String> terms = new ArrayList<>();
-        for (int i = mPrevWordsInfo.length - 1; i >= 0; --i) {
-            if (mPrevWordsInfo[i] != null && mPrevWordsInfo[i].isValid()) {
-                final NgramContext.WordInfo wordInfo = mPrevWordsInfo[i];
-                if (wordInfo.mIsBeginningOfSentence) {
-                    terms.add(BEGINNING_OF_SENTENCE_TAG);
-                } else {
-                    final String term = wordInfo.mWord.toString();
-                    if (!term.isEmpty()) {
-                        terms.add(term);
-                    }
-                }
-            }
-        }
-        return TextUtils.join(CONTEXT_SEPARATOR, terms);
-    }
-
-    /**
-     * Extracts the previous words context.
-     *
-     * @return a String array with the previous words.
-     */
-    public String[] extractPrevWordsContextArray() {
-        final ArrayList<String> prevTermList = new ArrayList<>();
-        for (int i = mPrevWordsInfo.length - 1; i >= 0; --i) {
-            if (mPrevWordsInfo[i] != null && mPrevWordsInfo[i].isValid()) {
-                final NgramContext.WordInfo wordInfo = mPrevWordsInfo[i];
-                if (wordInfo.mIsBeginningOfSentence) {
-                    prevTermList.add(BEGINNING_OF_SENTENCE_TAG);
-                } else {
-                    final String term = wordInfo.mWord.toString();
-                    if (!term.isEmpty()) {
-                        prevTermList.add(term);
-                    }
-                }
-            }
-        }
-        return prevTermList.toArray(new String[0]);
-    }
-
     public boolean isValid() {
         return mPrevWordsCount > 0 && mPrevWordsInfo[0].isValid();
     }

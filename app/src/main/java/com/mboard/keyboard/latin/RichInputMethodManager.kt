@@ -38,9 +38,9 @@ class RichInputMethodManager private constructor() {
 
     private val isInitializedInternal get() = this::imm.isInitialized
 
-    val currentSubtypeLocale get() = forcedSubtypeForTesting?.locale ?: currentSubtype.locale
+    val currentSubtypeLocale get() = currentSubtype.locale
 
-    val currentSubtype get() = forcedSubtypeForTesting ?: currentRichInputMethodSubtype
+    val currentSubtype get() = currentRichInputMethodSubtype
 
     val combiningRulesExtraValueOfCurrentSubtype get() =
         SubtypeLocaleUtils.getCombiningRulesExtraValue(currentSubtype.rawSubtype)
@@ -237,12 +237,6 @@ class RichInputMethodManager private constructor() {
 
         @JvmStatic
         fun isInitialized() = instance.isInitializedInternal
-
-        private var forcedSubtypeForTesting: RichInputMethodSubtype? = null
-
-        fun forceSubtype(subtype: InputMethodSubtype) {
-            forcedSubtypeForTesting = RichInputMethodSubtype.get(subtype)
-        }
 
         fun canSwitchLanguage(): Boolean {
             if (!isInitialized()) return false

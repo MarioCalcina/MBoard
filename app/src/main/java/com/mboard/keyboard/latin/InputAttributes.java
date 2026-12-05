@@ -130,7 +130,6 @@ public final class InputAttributes {
                 && InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS != variation
                 && InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD != variation;
 
-
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
             mNoLearning = (editorInfo.imeOptions & EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0;
         else
@@ -148,18 +147,6 @@ public final class InputAttributes {
 
     private boolean hasNoMicrophoneKeyOption() {
         return InputAttributes.inPrivateImeOptions(mPackageNameForPrivateImeOptions, NO_MICROPHONE, mEditorInfo);
-    }
-
-    @SuppressWarnings("unused")
-    private void dumpFlags(final int inputType) {
-        final int inputClass = inputType & InputType.TYPE_MASK_CLASS;
-        final String inputClassString = toInputClassString(inputClass);
-        final String variationString = toVariationString(
-                inputClass, inputType & InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS);
-        final String flagsString = toFlagsString(inputType & InputType.TYPE_MASK_FLAGS);
-        Log.i(TAG, "Input class: " + inputClassString);
-        Log.i(TAG, "Variation: " + variationString);
-        Log.i(TAG, "Flags: " + flagsString);
     }
 
     private static String toInputClassString(final int inputClass) {

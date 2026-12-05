@@ -454,15 +454,6 @@ public class Key implements Comparable<Key> {
         return Constants.printableCode(code);
     }
 
-    public String toLongString() {
-        final String iconName = getIconName();
-        final String topVisual = (iconName != null)
-                ? KeyboardIconsSet.PREFIX_ICON + iconName : getLabel();
-        final String hintLabel = getHintLabel();
-        final String visual = (hintLabel == null) ? topVisual : topVisual + "^" + hintLabel;
-        return toString() + " " + visual + "/" + backgroundName(mBackgroundType);
-    }
-
     private static String backgroundName(final int backgroundType) {
         return switch (backgroundType) {
             case BACKGROUND_TYPE_EMPTY -> "empty";
@@ -600,10 +591,6 @@ public class Key implements Comparable<Key> {
                     : params.mShiftedLetterHintInactivatedColor;
         }
         return params.mHintLetterColor;
-    }
-
-    public final int selectPopupKeyTextSize(final KeyDrawParams params) {
-        return hasLabelsInPopupKeys() ? params.mLabelSize : params.mLetterSize;
     }
 
     public final String getPreviewLabel() {

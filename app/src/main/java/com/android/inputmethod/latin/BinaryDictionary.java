@@ -349,6 +349,29 @@ public final class BinaryDictionary extends Dictionary {
         return getProbabilityNative(mNativeDict, codePoints);
     }
 
+    /**
+     * Mboard: lists all words with their probability, without the ngrams of getNextWordProperty.
+     * Words that are not real words (e.g. shortcut-only entries) have no probability and are skipped.
+     * Not thread safe: the dictionary keeps the iteration state, so only one iteration may run at a time.
+     */
+    @Override
+    public synchronized void forEachWord(final WordConsumer consumer) {
+        if (!isValidDictionary()) return;
+        final int[] codePoints = new int[DICTIONARY_MAX_WORD_LENGTH];
+        final boolean[] isBeginningOfSentence = new boolean[1];
+        int token = 0;
+        do {
+            Arrays.fill(codePoints, 0);
+            token = getNextWordNative(mNativeDict, token, codePoints, isBeginningOfSentence);
+            if (isBeginningOfSentence[0]) continue;
+            final String word = StringUtils.getStringFromNullTerminatedCodePointArray(codePoints);
+            if (word.isEmpty()) continue;
+            final int probability = getProbabilityNative(mNativeDict, StringUtils.toCodePointArray(word));
+            if (probability != NOT_A_PROBABILITY)
+                consumer.accept(word, probability);
+        } while (token != 0);
+    }
+
     @Override
     public int getMaxFrequencyOfExactMatches(final String word) {
         if (TextUtils.isEmpty(word)) {

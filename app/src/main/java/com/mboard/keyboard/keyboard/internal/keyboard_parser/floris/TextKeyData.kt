@@ -332,10 +332,6 @@ sealed interface KeyData : AbstractKeyData {
     }
 
 
-    fun isSpaceKey(): Boolean {
-        return code == Constants.CODE_SPACE || code == KeyCode.CJK_SPACE || code == KeyCode.ZWNJ || code == KeyCode.KESHIDA
-    }
-
     fun isKeyPlaceholder() = type == KeyType.PLACEHOLDER && code == KeyCode.UNSPECIFIED && width == 0f
 
     /** this expects that codes and labels are already converted from FlorisBoard values, usually through compute */

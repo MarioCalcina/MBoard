@@ -19,7 +19,6 @@ import com.mboard.keyboard.keyboard.KeyboardActionListener
 import com.mboard.keyboard.keyboard.KeyboardLayoutSet
 import com.mboard.keyboard.keyboard.KeyboardSwitcher
 import com.mboard.keyboard.keyboard.emoji.SupportedEmojis
-import com.mboard.keyboard.latin.BuildConfig
 import com.mboard.keyboard.latin.R
 import com.mboard.keyboard.latin.SystemBroadcastReceiver
 import com.mboard.keyboard.latin.common.splitOnWhitespace
@@ -83,7 +82,7 @@ fun AdvancedSettingsScreen(
         R.string.settings_category_experimental,
         Settings.PREF_EMOJI_MAX_SDK,
         Settings.PREF_URL_DETECTION,
-        if (BuildConfig.BUILD_TYPE != "nouserlib") SettingsWithoutKey.LOAD_GESTURE_LIB else null
+        SettingsWithoutKey.LOAD_GESTURE_LIB,
     )
     SearchSettingsScreen(
         onClickBack = onClickBack,

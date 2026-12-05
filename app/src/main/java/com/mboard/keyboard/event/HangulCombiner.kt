@@ -273,7 +273,6 @@ class HangulCombiner : Combiner {
         val combined: String get() = (0xac00 + (initial?.ordinal ?: 0) * 21 * 28
                 + (medial?.ordinal ?: 0) * 28
                 + (final?.ordinal ?: 0)).toChar().toString()
-        val uncombined: String get() = (initial?.string ?: "") + (medial?.string ?: "") + (final?.string ?: "")
         val uncombinedCompat: String get() = (initial?.toConsonant()?.string ?: "") +
                 (medial?.toVowel()?.string ?: "") + (final?.toConsonant()?.string ?: "")
         val string: String get() = if (this.combinable) this.combined else this.uncombinedCompat

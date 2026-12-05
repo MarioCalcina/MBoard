@@ -184,6 +184,23 @@ public abstract class Dictionary {
         return null;
     }
 
+    /** Mboard: receives the words of a dictionary, see {@link #forEachWord} */
+    public interface WordConsumer {
+        void accept(String word, int probability);
+    }
+
+    /**
+     * Mboard: calls the consumer for each word with its probability, for the built-in gesture typing.
+     * Dictionaries that can't list their words do nothing. May take a while for large dictionaries.
+     */
+    public void forEachWord(final WordConsumer consumer) {
+    }
+
+    /** Mboard: whether the word is marked as possibly offensive (only known for dictionaries that list their words) */
+    public boolean isPossiblyOffensive(final String word) {
+        return false;
+    }
+
     /**
      * Not a true dictionary. A placeholder used to indicate suggestions that don't come from any
      * real dictionary.

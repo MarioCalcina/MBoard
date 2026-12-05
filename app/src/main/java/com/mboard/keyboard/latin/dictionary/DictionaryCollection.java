@@ -95,6 +95,19 @@ public final class DictionaryCollection extends Dictionary {
     }
 
     @Override
+    public void forEachWord(final WordConsumer consumer) {
+        for (final Dictionary dict : mDictionaries)
+            dict.forEachWord(consumer);
+    }
+
+    @Override
+    public boolean isPossiblyOffensive(final String word) {
+        for (final Dictionary dict : mDictionaries)
+            if (dict.isPossiblyOffensive(word)) return true;
+        return false;
+    }
+
+    @Override
     public void close() {
         for (final Dictionary dict : mDictionaries)
             dict.close();

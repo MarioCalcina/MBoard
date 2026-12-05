@@ -148,7 +148,7 @@
     <string name="button_restore">Restaurar</string>
     <string name="secondary_locale">Escritura multilingüe</string>
     <string name="load_gesture_library">Cargar la biblioteca de escritura gestual</string>
-    <string name="load_gesture_library_summary">Permite cargar una biblioteca nativa para habilitar la escritura gestual</string>
+    <string name="load_gesture_library_summary">Opcional: una biblioteca nativa que puede reconocer los gestos mejor que el reconocedor incluido</string>
     <string name="checksum_mismatch_message">Archivo de biblioteca desconocido. ¿Seguro que proviene de una fuente confiable y es para «%s»?</string>
     <string name="load_gesture_library_button_load">Cargar biblioteca</string>
     <string name="load_gesture_library_button_delete">Borrar biblioteca</string>
@@ -410,6 +410,18 @@
     <string name="suggest_punctuation_summary">Muestra signos de puntuación cuando no haya otras sugerencias disponibles</string>
     <string name="clipboard_history_pinned_first">Mostrar los elementos fijados arriba</string>
     <string name="backup_restored">Copia de seguridad restaurada</string>
+    <string name="clipboard_screenshots">Añadir capturas de pantalla</string>
+    <string name="clipboard_screenshots_summary">Las capturas nuevas aparecen en el historial del portapapeles, listas para pegar. Requiere permiso para leer imágenes</string>
+    <string name="clipboard_screenshot">Captura de pantalla</string>
+    <string name="backup_password_title">Proteger la copia con contraseña</string>
+    <string name="backup_password_message">Opcional, pero recomendado. Sin contraseña, la copia se guarda sin cifrar y cualquiera que tenga el archivo puede leer tus palabras aprendidas, tu diccionario personal y el portapapeles. Si olvidas la contraseña, no podrás restaurar la copia.</string>
+    <string name="backup_password_hint">Contraseña</string>
+    <string name="backup_password_repeat_hint">Repite la contraseña</string>
+    <string name="backup_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="backup_saved">Copia de seguridad guardada</string>
+    <string name="restore_password_title">Copia cifrada</string>
+    <string name="restore_password_message">Escribe la contraseña que usaste al guardar esta copia.</string>
+    <string name="restore_wrong_password">contraseña incorrecta o archivo dañado</string>
     <string name="save_subtype_per_app">Recordar el idioma por aplicación</string>
     <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
     <string name="subtype_khipro_bn">%s (Khipro)</string>

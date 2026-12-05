@@ -81,8 +81,6 @@ import com.mboard.keyboard.latin.utils.KtxKt;
 import com.mboard.keyboard.latin.utils.LeakGuardHandlerWrapper;
 import com.mboard.keyboard.latin.utils.Log;
 import com.mboard.keyboard.latin.utils.RecapitalizeMode;
-import com.mboard.keyboard.latin.utils.StatsUtils;
-import com.mboard.keyboard.latin.utils.StatsUtilsManager;
 import com.mboard.keyboard.latin.utils.SubtypeLocaleUtils;
 import com.mboard.keyboard.latin.utils.SubtypeSettings;
 import com.mboard.keyboard.latin.utils.SubtypeState;
@@ -142,7 +140,6 @@ public class LatinIME extends InputMethodService implements
     private RichInputMethodManager mRichImm;
     final KeyboardSwitcher mKeyboardSwitcher;
     private final SubtypeState mSubtypeState = new SubtypeState((InputMethodSubtype subtype) -> { switchToSubtype(subtype); return Unit.INSTANCE; });
-    private final StatsUtilsManager mStatsUtilsManager;
     // Working variable for {@link #startShowingInputView()} and
     // {@link #onEvaluateInputViewShown()}.
     private boolean mIsExecutingStartShowingInputView;
@@ -203,7 +200,6 @@ public class LatinIME extends InputMethodService implements
         private static final int MSG_DEALLOCATE_MEMORY = 9;
         private static final int MSG_SWITCH_LANGUAGE_AUTOMATICALLY = 10;
         // Update this when adding new messages
-        private static final int MSG_LAST = MSG_SWITCH_LANGUAGE_AUTOMATICALLY;
 
         private static final int ARG1_NOT_GESTURE_INPUT = 0;
         private static final int ARG1_DISMISS_GESTURE_FLOATING_PREVIEW_TEXT = 1;
@@ -380,12 +376,6 @@ public class LatinIME extends InputMethodService implements
             return hasMessages(MSG_DEALLOCATE_MEMORY);
         }
 
-        public void removeAllMessages() {
-            for (int i = 0; i <= MSG_LAST; ++i) {
-                removeMessages(i);
-            }
-        }
-
         public void showGesturePreviewAndSetSuggestions(final SuggestedWords suggestedWords,
                                                         final boolean dismissGestureFloatingPreviewText) {
             removeMessages(MSG_SHOW_GESTURE_PREVIEW_AND_SET_SUGGESTIONS);
@@ -532,7 +522,6 @@ public class LatinIME extends InputMethodService implements
         super();
         mSettings = Settings.getInstance();
         mKeyboardSwitcher = KeyboardSwitcher.getInstance();
-        mStatsUtilsManager = StatsUtilsManager.getInstance();
         mKeyboardActionListener = new KeyboardActionListenerImpl(this, mInputLogic);
         mIsHardwareAcceleratedDrawingEnabled = this.enableHardwareAcceleration();
         Log.i(TAG, "Hardware accelerated drawing: " + mIsHardwareAcceleratedDrawingEnabled);
@@ -545,7 +534,6 @@ public class LatinIME extends InputMethodService implements
         mRichImm = RichInputMethodManager.getInstance();
         AudioAndHapticFeedbackManager.init(this);
         AccessibilityUtils.init(this);
-        mStatsUtilsManager.onCreate(this, mDictionaryFacilitator);
         mDisplayContext = KtxKt.getDisplayContext(this);
         KeyboardSwitcher.init(this);
         super.onCreate();
@@ -582,7 +570,6 @@ public class LatinIME extends InputMethodService implements
         emojiSearchFilter.addAction(EmojiSearchActivity.EMOJI_SEARCH_DONE_ACTION);
         ContextCompat.registerReceiver(this, mEmojiSearchReceiver, emojiSearchFilter, ContextCompat.RECEIVER_NOT_EXPORTED);
 
-        StatsUtils.onCreate(mSettings.getCurrent(), mRichImm);
     }
 
     private void loadSettings() {
@@ -602,7 +589,7 @@ public class LatinIME extends InputMethodService implements
         refreshPersonalizationDictionarySession(currentSettingsValues);
         mInputLogic.mSuggest.clearNextWordSuggestionsCache();
         mInputLogic.updateEmojiDictionary(locale);
-        mStatsUtilsManager.onLoadSettings(this, currentSettingsValues);
+        mClipboardHistoryManager.onSettingsChanged();
     }
 
     private void refreshPersonalizationDictionarySession(
@@ -703,7 +690,6 @@ public class LatinIME extends InputMethodService implements
         unregisterReceiver(mDictionaryPackInstallReceiver);
         unregisterReceiver(mRestartAfterDeviceUnlockReceiver);
         unregisterReceiver(mEmojiSearchReceiver);
-        mStatsUtilsManager.onDestroy(this /* context */);
         super.onDestroy();
         mHandler.removeCallbacksAndMessages(null);
         deallocateMemory();
@@ -752,7 +738,6 @@ public class LatinIME extends InputMethodService implements
 
     @Override
     public View onCreateInputView() {
-        StatsUtils.onCreateInputView();
         return mKeyboardSwitcher.onCreateInputView(KtxKt.getDisplayContext(this), mIsHardwareAcceleratedDrawingEnabled);
     }
 
@@ -787,14 +772,11 @@ public class LatinIME extends InputMethodService implements
     @Override
     public void onStartInputView(final EditorInfo editorInfo, final boolean restarting) {
         mHandler.onStartInputView(editorInfo, restarting);
-        mStatsUtilsManager.onStartInputView();
     }
 
     @Override
     public void onFinishInputView(final boolean finishingInput) {
-        StatsUtils.onFinishInputView();
         mHandler.onFinishInputView(finishingInput);
-        mStatsUtilsManager.onFinishInputView();
         mGestureConsumer = GestureConsumer.NULL_GESTURE_CONSUMER;
     }
 
@@ -821,7 +803,6 @@ public class LatinIME extends InputMethodService implements
         if (DebugFlags.DEBUG_ENABLED)
             Log.d(TAG, "switching to subtype " + SettingsSubtype.Companion.toSettingsSubtype(subtype));
         mSubtypeState.onSubtypeChanged(oldSubtype, subtype);
-        StatsUtils.onSubtypeChanged(oldSubtype, subtype);
         mRichImm.onSubtypeChanged(subtype);
         mInputLogic.onSubtypeChanged(SubtypeLocaleUtils.getCombiningRulesExtraValue(subtype),
                 mSettings.getCurrent());
@@ -909,9 +890,6 @@ public class LatinIME extends InputMethodService implements
             accessUtils.onStartInputViewInternal(mainKeyboardView, editorInfo, restarting);
         }
 
-        StatsUtils.onStartInputView(editorInfo.inputType,
-                Settings.getValues().mDisplayOrientation,
-                !isDifferentTextField);
 
         // The EditorInfo might have a flag that affects fullscreen mode.
         // Note: This call should be done by InputMethodService?

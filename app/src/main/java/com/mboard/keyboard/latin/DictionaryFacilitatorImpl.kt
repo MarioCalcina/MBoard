@@ -10,6 +10,7 @@ import android.content.Context
 import android.provider.UserDictionary
 import android.util.LruCache
 import com.mboard.keyboard.keyboard.Keyboard
+import com.mboard.keyboard.latin.gesture.BuiltInGestureTyping
 import com.mboard.keyboard.keyboard.emoji.SupportedEmojis
 import com.mboard.keyboard.latin.DictionaryFacilitator.DictionaryInitializationListener
 import com.mboard.keyboard.latin.NgramContext.WordInfo
@@ -250,6 +251,8 @@ class DictionaryFacilitatorImpl : DictionaryFacilitator {
                         dictGroup.setMainDict(mainDict)
                     }
                 }
+                if (Settings.getValues()?.mGestureInputEnabled == true)
+                    dictGroupsWithNewMainDict.forEach { BuiltInGestureTyping.preload(it.second) }
 
                 listener?.onUpdateMainDictionaryAvailability(hasAtLeastOneInitializedMainDictionary())
                 latchForWaitingLoadingMainDictionary.countDown()
@@ -492,12 +495,12 @@ class DictionaryFacilitatorImpl : DictionaryFacilitator {
         for (i in 1..dictionaryGroups.lastIndex) {
             scope.launch {
                 suggestionsArray[i] = getSuggestions(composedData, ngramContext, settingsValuesForSuggestion, sessionId,
-                    proximityInfoHandle, weightOfLangModelVsSpatialModel, dictionaryGroups[i])
+                    proximityInfoHandle, weightOfLangModelVsSpatialModel, dictionaryGroups[i], keyboard)
                 waitForOtherDicts?.countDown()
             }
         }
         suggestionsArray[0] = getSuggestions(composedData, ngramContext, settingsValuesForSuggestion, sessionId,
-            proximityInfoHandle, weightOfLangModelVsSpatialModel, dictionaryGroups[0])
+            proximityInfoHandle, weightOfLangModelVsSpatialModel, dictionaryGroups[0], keyboard)
         val suggestionResults = SuggestionResults(
             SuggestedWords.MAX_SUGGESTIONS, ngramContext.isBeginningOfSentenceContext, false
         )
@@ -517,13 +520,19 @@ class DictionaryFacilitatorImpl : DictionaryFacilitator {
     private fun getSuggestions(
         composedData: ComposedData, ngramContext: NgramContext,
         settingsValuesForSuggestion: SettingsValuesForSuggestion, sessionId: Int,
-        proximityInfoHandle: Long, weightOfLangModelVsSpatialModel: FloatArray, dictGroup: DictionaryGroup
+        proximityInfoHandle: Long, weightOfLangModelVsSpatialModel: FloatArray, dictGroup: DictionaryGroup,
+        keyboard: Keyboard
     ): List<SuggestedWordInfo> {
         val suggestions = ArrayList<SuggestedWordInfo>()
         val weightForLocale = dictGroup.getWeightForLocale(dictionaryGroups, composedData.mIsBatchMode)
         for (dictType in DictionaryFacilitator.ALL_DICTIONARY_TYPES) {
             val dictionary = dictGroup.getDict(dictType) ?: continue
-            val dictionarySuggestions = dictionary.getSuggestions(composedData, ngramContext, proximityInfoHandle,
+            // Mboard: without the closed gesture library, gestures are decoded by the built-in decoder, using the main dictionary
+            val dictionarySuggestions = if (composedData.mIsBatchMode && BuiltInGestureTyping.isUsed) {
+                if (dictType != Dictionary.TYPE_MAIN) continue
+                BuiltInGestureTyping.getSuggestions(composedData, keyboard, dictionary, weightForLocale,
+                    settingsValuesForSuggestion.mBlockPotentiallyOffensive)
+            } else dictionary.getSuggestions(composedData, ngramContext, proximityInfoHandle,
                 settingsValuesForSuggestion, sessionId, weightForLocale, weightOfLangModelVsSpatialModel
             ) ?: continue
 

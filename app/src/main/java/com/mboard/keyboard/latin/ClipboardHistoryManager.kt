@@ -37,6 +37,7 @@ import com.mboard.keyboard.latin.utils.prefs
 import kotlinx.coroutines.GlobalScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import java.io.File
 
 class ClipboardHistoryManager(
         private val latinIME: LatinIME
@@ -46,6 +47,12 @@ class ClipboardHistoryManager(
     private var clipboardSuggestionView: View? = null
     private var clipboardDao: ClipboardDao? = null
     private var tempPrimaryClip = false
+    private var created = false
+    private val screenshotObserver = ScreenshotObserver(latinIME) { uri, mimeType, name -> addScreenshot(uri, mimeType, name) }
+    // Mboard: the last screenshot added to the history, offered in the suggestion strip while it is recent
+    private var recentScreenshotId = -1L
+    private var recentScreenshotTime = 0L
+    private var primaryClipChangeTime = 0L
 
     fun onCreate() {
         clipboardManager = latinIME.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
@@ -53,13 +60,36 @@ class ClipboardHistoryManager(
         clipboardDao = ClipboardDao.getInstance(latinIME)
         if (latinIME.mSettings.current.mClipboardHistoryEnabled)
             fetchPrimaryClip()
+        created = true
+        onSettingsChanged()
     }
 
     fun onDestroy() {
+        created = false
+        screenshotObserver.setEnabled(false)
         clipboardManager.removePrimaryClipChangedListener(this)
     }
 
+    /** called when settings are loaded, possibly before [onCreate] */
+    fun onSettingsChanged() {
+        if (!created) return
+        screenshotObserver.setEnabled(latinIME.mSettings.current.mClipboardScreenshots)
+    }
+
+    private fun addScreenshot(uri: Uri, mimeType: String, name: String) {
+        if (!latinIME.mSettings.current.mClipboardScreenshots || !maySaveFromUri(uri, latinIME)) return
+        val dao = clipboardDao ?: return
+        val timeStamp = System.currentTimeMillis()
+        dao.addClipUri(timeStamp, false, uri, ClipDescription(name, arrayOf(mimeType)), latinIME)
+        val entry = (0 until dao.count()).map { dao.getAt(it) }.firstOrNull { it.timeStamp == timeStamp && it.filename != null }
+            ?: return // could not be read
+        recentScreenshotId = entry.id
+        recentScreenshotTime = timeStamp
+        dontShowCurrentSuggestion = false
+    }
+
     override fun onPrimaryClipChanged() {
+        if (!tempPrimaryClip) primaryClipChangeTime = System.currentTimeMillis()
         // Make sure we read clipboard content only if history settings is set
         if (latinIME.mSettings.current.mClipboardHistoryEnabled) {
             fetchPrimaryClip()
@@ -187,6 +217,9 @@ class ClipboardHistoryManager(
         if (!latinIME.mSettings.current.mSuggestClipboardContent) return null
         if (dontShowCurrentSuggestion) return null
         if (parent == null) return null
+        val inputType = editorInfo?.inputType ?: InputType.TYPE_NULL
+        if (recentScreenshotTime > primaryClipChangeTime) // Mboard: the screenshot is newer than the copied content
+            return getScreenshotSuggestionView(inputType, parent)
         val clipData = clipboardManager.primaryClip ?: return null
         if (clipData.itemCount == 0) return null
         val clipItem = clipData.getItemAt(0) ?: return null
@@ -196,58 +229,80 @@ class ClipboardHistoryManager(
         val timeStamp = ClipboardManagerCompat.getClipTimestamp(clipData)
         if (System.currentTimeMillis() - timeStamp > RECENT_TIME_MILLIS) return null
         val content = clipItem.coerceToText(latinIME)
+        if (hasText && (TextUtils.isEmpty(content) || InputTypeUtils.isNumberInputType(inputType) && !content.isValidNumber()))
+            return null
+        if (hasImage && InputTypeUtils.isNumberInputType(inputType)) return null
 
         // create the view
-        val binding = ClipboardSuggestionBinding.inflate(LayoutInflater.from(latinIME), parent, false)
-        val textView = binding.clipboardSuggestionText
-        val clipIcon = KeyboardIconsSet.instance.getIconDrawable(ToolbarKey.PASTE.name.lowercase())
-        clipIcon?.setBounds(0, 0, textView.lineHeight, textView.lineHeight) // scale the icon to the text
-        textView.setCompoundDrawablesRelative(clipIcon, null, null, null)
-        val inputType = editorInfo?.inputType ?: InputType.TYPE_NULL
-        if (hasText) {
-            if (TextUtils.isEmpty(content)) return null
-            if (InputTypeUtils.isNumberInputType(inputType) && !content.isValidNumber()) return null
-            val shortenedContent = content.take(200) // for display only
-            KeyboardTypeface.applyToTextView(textView)
-            textView.text = (if (isClipSensitive(inputType)) "*".repeat(shortenedContent.length) else shortenedContent)
-        }
-        val onClickListener = View.OnClickListener {
-            dontShowCurrentSuggestion = true
+        val binding = createSuggestionView(parent) {
             if (hasText) latinIME.onTextInput(content.toString())
             else latinIME.onEvent(Event.createSoftwareKeypressEvent(KeyCode.CLIPBOARD_PASTE, 0,
                 Constants.NOT_A_COORDINATE, Constants.NOT_A_COORDINATE, false))
-            AudioAndHapticFeedbackManager.getInstance().performHapticAndAudioFeedback(KeyCode.NOT_SPECIFIED, it, HapticEvent.KEY_PRESS)
-            binding.root.isGone = true
         }
-        textView.setOnClickListener(onClickListener)
-
+        if (hasText) {
+            val shortenedContent = content.take(200) // for display only
+            KeyboardTypeface.applyToTextView(binding.clipboardSuggestionText)
+            binding.clipboardSuggestionText.text =
+                if (isClipSensitive(inputType)) "*".repeat(shortenedContent.length) else shortenedContent
+        }
         if (hasImage) {
-            if (InputTypeUtils.isNumberInputType(inputType)) return null
-            val imageView = binding.clipboardSuggestionImage
-            imageView.isVisible = true
             try {
-                imageView.setImageURI(clipItem.uri)
+                binding.clipboardSuggestionImage.setImageURI(clipItem.uri)
             } catch (e: Exception) {
                 Log.w(TAG, "error setting clipboard image", e) // happens with SecurityException: Permission Denial
                 return null
             }
-            imageView.setOnClickListener(onClickListener)
+            binding.clipboardSuggestionImage.isVisible = true
         }
+        return binding.root.also { clipboardSuggestionView = it }
+    }
+
+    /** Mboard: suggests pasting the screenshot taken last, while it is recent */
+    private fun getScreenshotSuggestionView(inputType: Int, parent: ViewGroup): View? {
+        if (System.currentTimeMillis() - recentScreenshotTime > RECENT_TIME_MILLIS) return null
+        if (InputTypeUtils.isNumberInputType(inputType) || InputTypeUtils.isPasswordInputType(inputType)) return null
+        val entry = runCatching { clipboardDao?.get(recentScreenshotId) }.getOrNull() ?: return null // removed meanwhile
+        val file = File(ClipboardDao.clipFilesDir, entry.filename ?: return null)
+        val height = parent.height.takeIf { it > 0 } ?: latinIME.resources.getDimensionPixelSize(R.dimen.config_suggestions_strip_height)
+        val thumbnail = ScreenshotObserver.loadThumbnail(file, height) ?: return null
+
+        val binding = createSuggestionView(parent) { latinIME.mKeyboardActionListener.onContent(entry.getContentInfo(latinIME)) }
+        binding.clipboardSuggestionImage.apply {
+            isVisible = true
+            setImageBitmap(thumbnail)
+            contentDescription = latinIME.getString(R.string.clipboard_screenshot)
+        }
+        return binding.root.also { clipboardSuggestionView = it }
+    }
+
+    /** the suggestion with paste icon, close button and colors, calling [onPaste] when clicked */
+    private fun createSuggestionView(parent: ViewGroup, onPaste: () -> Unit): ClipboardSuggestionBinding {
+        val binding = ClipboardSuggestionBinding.inflate(LayoutInflater.from(latinIME), parent, false)
+        val colors = latinIME.mSettings.current.mColors
+        val textView = binding.clipboardSuggestionText
+        val clipIcon = KeyboardIconsSet.instance.getIconDrawable(ToolbarKey.PASTE.name.lowercase())
+        clipIcon?.setBounds(0, 0, textView.lineHeight, textView.lineHeight) // scale the icon to the text
+        clipIcon?.let { colors.setColor(it, ColorType.CLIPBOARD_SUGGESTION_ICON) }
+        textView.setCompoundDrawablesRelative(clipIcon, null, null, null)
+        textView.setTextColor(colors.get(ColorType.KEY_TEXT))
+
+        val onClickListener = View.OnClickListener {
+            dontShowCurrentSuggestion = true
+            onPaste()
+            AudioAndHapticFeedbackManager.getInstance().performHapticAndAudioFeedback(KeyCode.NOT_SPECIFIED, it, HapticEvent.KEY_PRESS)
+            binding.root.isGone = true
+        }
+        textView.setOnClickListener(onClickListener)
+        binding.clipboardSuggestionImage.setOnClickListener(onClickListener)
 
         val closeButton = binding.clipboardSuggestionClose
         closeButton.setImageDrawable(KeyboardIconsSet.instance.getIconDrawable(ToolbarKey.CLOSE_HISTORY.name.lowercase()))
         closeButton.layoutParams.width = textView.lineHeight // scale the icon to the text
         closeButton.layoutParams.height = textView.lineHeight
         closeButton.setOnClickListener { removeClipboardSuggestion() }
-
-        val colors = latinIME.mSettings.current.mColors
-        textView.setTextColor(colors.get(ColorType.KEY_TEXT))
-        clipIcon?.let { colors.setColor(it, ColorType.CLIPBOARD_SUGGESTION_ICON) }
         colors.setColor(closeButton, ColorType.REMOVE_SUGGESTION_ICON)
         colors.setBackground(binding.root, ColorType.CLIPBOARD_SUGGESTION_BACKGROUND)
-
-        clipboardSuggestionView = binding.root
-        return clipboardSuggestionView
+        return binding
     }
 
     private fun removeClipboardSuggestion() {

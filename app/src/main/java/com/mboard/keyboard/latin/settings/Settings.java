@@ -39,7 +39,6 @@ import com.mboard.keyboard.latin.utils.LayoutType;
 import com.mboard.keyboard.latin.utils.Log;
 import com.mboard.keyboard.latin.utils.ResourceUtils;
 import com.mboard.keyboard.latin.utils.RunInLocaleKt;
-import com.mboard.keyboard.latin.utils.StatsUtils;
 import com.mboard.keyboard.latin.utils.SubtypeSettings;
 import com.mboard.keyboard.latin.utils.ToolbarKey;
 import com.mboard.keyboard.latin.utils.ToolbarUtilsKt;
@@ -172,6 +171,7 @@ public final class Settings implements SharedPreferences.OnSharedPreferenceChang
     public static final String PREF_CLIPBOARD_HISTORY_PINNED_FIRST = "clipboard_history_pinned_first";
     public static final String PREF_CLIPBOARD_USE_FILES = "clipboard_histor_usey_files";
     public static final String PREF_CLIPBOARD_FILES_SIZE_LIMIT = "clipboard_history_files_size_limit";
+    public static final String PREF_CLIPBOARD_SCREENSHOTS = "clipboard_screenshots";
 
     public static final String PREF_ADD_TO_PERSONAL_DICTIONARY = "add_to_personal_dictionary";
     public static final String PREF_NAVBAR_COLOR = "navbar_color";
@@ -272,7 +272,6 @@ public final class Settings implements SharedPreferences.OnSharedPreferenceChang
             }
             ToolbarUtilsKt.clearCustomToolbarKeyCodes();
             loadSettings(mContext, mSettingsValues.mLocale, mSettingsValues.mInputAttributes);
-            StatsUtils.onLoadSettings(mSettingsValues);
         } finally {
             mSettingsValuesLock.unlock();
         }
@@ -316,10 +315,6 @@ public final class Settings implements SharedPreferences.OnSharedPreferenceChang
         return mSettingsValues;
     }
 
-    public static int readScreenMetrics(final Resources res) {
-        return res.getInteger(R.integer.config_screen_metrics);
-    }
-
     public static boolean readVibrationEnabled(final SharedPreferences prefs) {
         return prefs.getBoolean(PREF_VIBRATE_ON, Defaults.PREF_VIBRATE_ON)
                 && AudioAndHapticFeedbackManager.getInstance().hasVibrator();
@@ -340,10 +335,6 @@ public final class Settings implements SharedPreferences.OnSharedPreferenceChang
     public static boolean readGestureDynamicPreviewDefault(final Context context) {
         // if transitions are disabled for the system (reduced motion), moving preview should be disabled
         return SettingsKt.getTransitionAnimationScale(context) != 0.0f;
-    }
-
-    public static int readDefaultGestureFastTypingCooldown(final Resources res) {
-        return res.getInteger(R.integer.config_gesture_static_time_threshold_after_fast_typing);
     }
 
     public void toggleAlwaysIncognitoMode() {

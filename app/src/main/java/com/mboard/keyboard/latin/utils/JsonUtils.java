@@ -24,35 +24,6 @@ public final class JsonUtils {
 
     private static final String EMPTY_STRING = "";
 
-    public static List<Object> jsonStrToList(final String s) {
-        final ArrayList<Object> list = new ArrayList<>();
-        final JsonReader reader = new JsonReader(new StringReader(s));
-        try {
-            reader.beginArray();
-            while (reader.hasNext()) {
-                reader.beginObject();
-                while (reader.hasNext()) {
-                    final String name = reader.nextName();
-                    if (name.equals(INTEGER_CLASS_NAME)) {
-                        list.add(reader.nextInt());
-                    } else if (name.equals(STRING_CLASS_NAME)) {
-                        list.add(reader.nextString());
-                    } else {
-                        Log.w(TAG, "Invalid name: " + name);
-                        reader.skipValue();
-                    }
-                }
-                reader.endObject();
-            }
-            reader.endArray();
-            return list;
-        } catch (final IOException ignored) {
-        } finally {
-            close(reader);
-        }
-        return Collections.emptyList();
-    }
-
     private static void close(final Closeable closeable) {
         try {
             if (closeable != null) {

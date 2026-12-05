@@ -4,9 +4,6 @@ object DebugLogUtils {
     @JvmStatic
     fun getStackTrace(limit: Int) = getStackTrace(limit, 1)
 
-    @JvmStatic
-    fun getSimpleStackTrace(limit: Int) = getStackTrace(limit, 1, true, ", ")
-
     /**
      * Get the string representation of the current stack trace, for debugging purposes.
      * @param limit the maximum number of stack frames to be returned.

@@ -122,6 +122,22 @@ public final class ReadOnlyBinaryDictionary extends Dictionary {
     }
 
     @Override
+    public void forEachWord(final WordConsumer consumer) {
+        mLock.readLock().lock();
+        try {
+            mBinaryDictionary.forEachWord(consumer);
+        } finally {
+            mLock.readLock().unlock();
+        }
+    }
+
+    @Override
+    public boolean isPossiblyOffensive(final String word) {
+        final WordProperty property = getWordProperty(word, false);
+        return property != null && property.mIsPossiblyOffensive;
+    }
+
+    @Override
     public void close() {
         mLock.writeLock().lock();
         try {

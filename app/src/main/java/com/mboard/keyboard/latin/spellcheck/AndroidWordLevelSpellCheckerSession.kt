@@ -8,7 +8,6 @@ package com.mboard.keyboard.latin.spellcheck
 
 import android.database.ContentObserver
 import android.os.Binder
-import android.os.Build
 import android.provider.UserDictionary.Words
 import android.service.textservice.SpellCheckerService
 import android.text.TextUtils
@@ -29,7 +28,6 @@ import com.mboard.keyboard.latin.utils.Log
 import com.mboard.keyboard.latin.utils.ScriptUtils
 import com.mboard.keyboard.latin.utils.ScriptUtils.isLetterPartOfScript
 import com.mboard.keyboard.latin.utils.ScriptUtils.script
-import com.mboard.keyboard.latin.utils.StatsUtils
 import com.mboard.keyboard.latin.utils.SubtypeLocaleUtils
 import com.mboard.keyboard.latin.utils.SubtypeSettings.getSelectedSubtype
 import com.mboard.keyboard.latin.utils.SuggestionResults
@@ -71,18 +69,16 @@ abstract class AndroidWordLevelSpellCheckerSession(private val mService: Android
     override fun getLocale(): String? {
         // This function was taken from https://github.com/LineageOS/android_frameworks_base/blob/1235c24a0f092d0e41fd8e86f332f8dc03896a7b/services/core/java/com/android/server/TextServicesManagerService.java#L544 and slightly adopted.
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            val imm = mService.applicationContext.getSystemService(InputMethodManager::class.java)
-            val currentInputMethodSubtype = imm?.currentInputMethodSubtype
-            if (currentInputMethodSubtype != null) {
-                val localeString = currentInputMethodSubtype.locale
-                if (localeString.isNotEmpty()) {
-                    return localeString // Use keyboard locale if available in the spell checker
-                }
-                // localeString for this app is always empty, get it from settings if possible
-                if (currentInputMethodSubtype.extraValue == "dummy") { // make sure this app is used
-                    return getSelectedSubtype(mService.prefs()).locale
-                }
+        val imm = mService.applicationContext.getSystemService(InputMethodManager::class.java)
+        val currentInputMethodSubtype = imm?.currentInputMethodSubtype
+        if (currentInputMethodSubtype != null) {
+            val localeString = currentInputMethodSubtype.locale
+            if (localeString.isNotEmpty()) {
+                return localeString // Use keyboard locale if available in the spell checker
+            }
+            // localeString for this app is always empty, get it from settings if possible
+            if (currentInputMethodSubtype.extraValue == "dummy") { // make sure this app is used
+                return getSelectedSubtype(mService.prefs()).locale
             }
         }
 
@@ -186,12 +182,6 @@ abstract class AndroidWordLevelSpellCheckerSession(private val mService: Android
                 }
                 Log.i(TAG, "onGetSuggestionsInternal() : Suggestions =$builder")
             }
-            // Handle word not in dictionary.
-            // This is called only once per unique word, so entering multiple instances of the same word does not
-            // result in more than one call to this method.
-            // Also, upon changing the orientation of the device, this is called again for every unique invalid word in the text box.
-            StatsUtils.onInvalidWordIdentification(text)
-
             val flags = SuggestionsInfo.RESULT_ATTR_LOOKS_LIKE_TYPO or
                 (if (result.mHasRecommendedSuggestions) SuggestionsInfo.RESULT_ATTR_HAS_RECOMMENDED_SUGGESTIONS else 0)
             val retval = SuggestionsInfo(flags, result.mSuggestions)

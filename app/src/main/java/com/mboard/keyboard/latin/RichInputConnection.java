@@ -45,7 +45,6 @@ import com.mboard.keyboard.latin.settings.SpacingAndPunctuations;
 import com.mboard.keyboard.latin.utils.CapsModeUtils;
 import com.mboard.keyboard.latin.utils.DebugLogUtils;
 import com.mboard.keyboard.latin.utils.NgramContextUtils;
-import com.mboard.keyboard.latin.utils.StatsUtils;
 import com.mboard.keyboard.latin.utils.TextRange;
 
 import java.util.concurrent.TimeUnit;
@@ -554,7 +553,6 @@ public final class RichInputConnection implements PrivateCommandPerformer {
         if (duration >= timeout) {
             final String operationName = OPERATION_NAMES[operation];
             Log.w(TAG, "Slow InputConnection: " + operationName + " took " + duration + " ms.");
-            StatsUtils.onInputConnectionLaggy(operation, duration);
             mLastSlowInputConnectionTime = SystemClock.uptimeMillis();
         } else if (duration < timeout / 5 && hasSlowInputConnection()) {
             // we have a fast connection now, maybe the slowness was just a hickup

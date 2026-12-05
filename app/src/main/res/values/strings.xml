@@ -240,6 +240,30 @@
     <string name="button_restore">Restore</string>
     <!-- Message when backup is restored successfully -->
     <string name="backup_restored">Backup restored</string>
+    <!-- Mboard: title of the dialog asking for an optional password before saving a backup -->
+    <!-- Mboard: option to add new screenshots to the clipboard history -->
+    <string name="clipboard_screenshots">Add screenshots</string>
+    <!-- Mboard: description of the option to add new screenshots to the clipboard history -->
+    <string name="clipboard_screenshots_summary">New screenshots appear in the clipboard history, ready to paste. Needs permission to read images</string>
+    <!-- Mboard: accessibility description of a screenshot suggested for pasting -->
+    <string name="clipboard_screenshot">Screenshot</string>
+    <string name="backup_password_title">Protect backup with a password</string>
+    <!-- Mboard: explanation in the backup password dialog -->
+    <string name="backup_password_message">Optional, but recommended. Without a password the backup is saved unencrypted, and anyone with the file can read your learned words, personal dictionary and clipboard. If you forget the password, the backup can\'t be restored.</string>
+    <!-- Mboard: label of the password field -->
+    <string name="backup_password_hint">Password</string>
+    <!-- Mboard: label of the field to repeat the password -->
+    <string name="backup_password_repeat_hint">Repeat password</string>
+    <!-- Mboard: shown when the two passwords are different -->
+    <string name="backup_password_mismatch">The passwords don\'t match</string>
+    <!-- Mboard: shown when the backup file was written -->
+    <string name="backup_saved">Backup saved</string>
+    <!-- Mboard: title of the dialog asking for the password of an encrypted backup -->
+    <string name="restore_password_title">Encrypted backup</string>
+    <!-- Mboard: message of the dialog asking for the password of an encrypted backup -->
+    <string name="restore_password_message">Enter the password you used when saving this backup.</string>
+    <!-- Mboard: error when the password of an encrypted backup is wrong -->
+    <string name="restore_wrong_password">wrong password, or the file is damaged</string>
     <!-- Preferences item for format for timestamp keycode -->
     <string name="timestamp_format_title">Format for timestamp key</string>
     <!-- Message in preferences how to get timestamp key -->
@@ -251,7 +275,7 @@
     <!-- Preferences item for loading an external gesture typing library -->
     <string name="load_gesture_library">Load gesture typing library</string>
     <!-- Description for "load_gesture_library" option -->
-    <string name="load_gesture_library_summary">Provide a native library to enable gesture typing</string>
+    <string name="load_gesture_library_summary">Optional: a native library that may recognize gestures better than the built-in decoder</string>
     <!-- Message in load gesture library dialog -->
     <string name="load_gesture_library_message">You will need the library for \'%s\'. Incompatible libraries may crash when using gesture typing.
         \n\nWarning: loading external code can be a security risk. Only use a library from a source you trust.</string>

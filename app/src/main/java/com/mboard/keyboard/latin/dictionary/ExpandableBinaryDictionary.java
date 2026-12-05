@@ -236,18 +236,6 @@ abstract public class ExpandableBinaryDictionary extends Dictionary {
         });
     }
 
-    /**
-     * Check whether GC is needed and run GC if required.
-     */
-    public void runGCIfRequired(final boolean mindsBlockByGC) {
-        asyncExecuteTaskWithWriteLock(() -> {
-            if (getBinaryDictionary() == null) {
-                return;
-            }
-            runGCIfRequiredLocked(mindsBlockByGC);
-        });
-    }
-
     protected void runGCIfRequiredLocked(final boolean mindsBlockByGC) {
         if (mBinaryDictionary.needsToRunGC(mindsBlockByGC)) {
             mBinaryDictionary.flushWithGC();
@@ -434,7 +422,6 @@ abstract public class ExpandableBinaryDictionary extends Dictionary {
         return NOT_A_PROBABILITY;
     }
 
-
     /**
      * Loads the current binary dictionary from internal storage. Assumes the dictionary file
      * exists.
@@ -610,34 +597,4 @@ abstract public class ExpandableBinaryDictionary extends Dictionary {
         });
     }
 
-    /**
-     * Returns dictionary content required for syncing.
-     */
-    public WordProperty[] getWordPropertiesForSyncing() {
-        reloadDictionaryIfRequired();
-        final AsyncResultHolder<WordProperty[]> result =
-                new AsyncResultHolder<>("WordPropertiesForSync");
-        asyncExecuteTaskWithLock(mLock.readLock(), () -> {
-            final ArrayList<WordProperty> wordPropertyList = new ArrayList<>();
-            final BinaryDictionary binaryDictionary = getBinaryDictionary();
-            if (binaryDictionary == null) {
-                return;
-            }
-            int token = 0;
-            do {
-                // TODO: We need a new API that returns *new* un-synced data.
-                final BinaryDictionary.GetNextWordPropertyResult nextWordPropertyResult =
-                        binaryDictionary.getNextWordProperty(token);
-                final WordProperty wordProperty = nextWordPropertyResult.mWordProperty;
-                if (wordProperty == null) {
-                    break;
-                }
-                wordPropertyList.add(wordProperty);
-                token = nextWordPropertyResult.mNextToken;
-            } while (token != 0);
-            result.set(wordPropertyList.toArray(new WordProperty[0]));
-        });
-        // TODO: Figure out the best timeout duration for this API.
-        return result.get(DEFAULT_WORD_PROPERTIES_FOR_SYNC, TIMEOUT_FOR_READ_OPS_IN_MILLISECONDS);
-    }
 }

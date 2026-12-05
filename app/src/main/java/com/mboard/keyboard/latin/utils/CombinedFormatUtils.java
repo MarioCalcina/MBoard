@@ -103,7 +103,4 @@ public class CombinedFormatUtils {
         return builder.toString();
     }
 
-    public static boolean isLiteralTrue(final String value) {
-        return TRUE_VALUE.equalsIgnoreCase(value);
-    }
 }

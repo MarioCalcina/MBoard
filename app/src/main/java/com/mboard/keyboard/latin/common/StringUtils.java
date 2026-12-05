@@ -468,32 +468,6 @@ public final class StringUtils {
         return lastIndex - i;
     }
 
-    /**
-     * Returns whether the last composed word contains line-breaking character (e.g. CR or LF).
-     *
-     * @param text the text to be examined.
-     * @return {@code true} if the last composed word contains line-breaking separator.
-     */
-    public static boolean hasLineBreakCharacter(@Nullable final String text) {
-        if (isEmpty(text)) {
-            return false;
-        }
-        for (int i = text.length() - 1; i >= 0; --i) {
-            final char c = text.charAt(i);
-            switch (c) {
-                case CHAR_LINE_FEED:
-                case CHAR_VERTICAL_TAB:
-                case CHAR_FORM_FEED:
-                case CHAR_CARRIAGE_RETURN:
-                case CHAR_NEXT_LINE:
-                case CHAR_LINE_SEPARATOR:
-                case CHAR_PARAGRAPH_SEPARATOR:
-                    return true;
-            }
-        }
-        return false;
-    }
-
     // unicode blocks that contain emojis
     // very fast check, but there are very few blocks that exclusively contain emojis,
     public static boolean mightBeEmoji(final int c) {

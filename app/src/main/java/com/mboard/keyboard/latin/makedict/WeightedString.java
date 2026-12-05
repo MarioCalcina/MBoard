@@ -30,10 +30,6 @@ public final class WeightedString {
         return mProbabilityInfo.mProbability;
     }
 
-    public void setProbability(final int probability) {
-        mProbabilityInfo = new ProbabilityInfo(probability);
-    }
-
     @Override
     public int hashCode() {
         return Arrays.hashCode(new Object[] { mWord, mProbabilityInfo});

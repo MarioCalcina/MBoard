@@ -14,7 +14,6 @@ import android.os.SystemClock
 import android.provider.Settings
 import android.text.TextUtils
 import com.mboard.keyboard.latin.utils.Log
-import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
 import android.view.accessibility.AccessibilityEvent
@@ -72,16 +71,10 @@ class AccessibilityUtils private constructor() {
             if (speakPassword) return false
         }
         // Always speak if the user is listening through headphones.
-        val listeningThroughHeadphones = if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
-            @Suppress("deprecation") // no replacement available
-            mAudioManager.isWiredHeadsetOn || mAudioManager.isBluetoothA2dpOn
-        } else {
-            // try the same as the deprecated thing above, for what we can assume to be headphones
-            mAudioManager.getDevices(AudioManager.GET_DEVICES_OUTPUTS).any {
-                when (it.type) {
-                    TYPE_WIRED_HEADSET, TYPE_WIRED_HEADPHONES, TYPE_BLUETOOTH_SCO, TYPE_BLUETOOTH_A2DP, TYPE_USB_HEADSET, TYPE_HEARING_AID, TYPE_BLE_HEADSET -> true
-                    else -> false
-                }
+        val listeningThroughHeadphones = mAudioManager.getDevices(AudioManager.GET_DEVICES_OUTPUTS).any {
+            when (it.type) {
+                TYPE_WIRED_HEADSET, TYPE_WIRED_HEADPHONES, TYPE_BLUETOOTH_SCO, TYPE_BLUETOOTH_A2DP, TYPE_USB_HEADSET, TYPE_HEARING_AID, TYPE_BLE_HEADSET -> true
+                else -> false
             }
         }
         return if (listeningThroughHeadphones) false
@@ -209,18 +202,6 @@ class AccessibilityUtils private constructor() {
             instance.initInternal(context)
         }
 
-        /**
-         * Returns {@true} if the provided event is a touch exploration (e.g. hover)
-         * event. This is used to determine whether the event should be processed by
-         * the touch exploration code within the keyboard.
-         *
-         * @param event The event to check.
-         * @return {@true} is the event is a touch exploration event
-         */
-        fun isTouchExplorationEvent(event: MotionEvent): Boolean {
-            val action = event.action
-            return action == MotionEvent.ACTION_HOVER_ENTER || action == MotionEvent.ACTION_HOVER_EXIT || action == MotionEvent.ACTION_HOVER_MOVE
-        }
 
         fun obtainEvent(eventType: Int): AccessibilityEvent =
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {

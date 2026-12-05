@@ -8,7 +8,6 @@ package com.mboard.keyboard.keyboard
 import android.text.InputType
 import android.text.TextUtils
 import android.view.inputmethod.EditorInfo
-import com.mboard.keyboard.compat.EditorInfoCompatUtils.imeActionName
 import com.mboard.keyboard.latin.CapsMode
 import com.mboard.keyboard.latin.R
 import com.mboard.keyboard.latin.RichInputMethodSubtype
@@ -88,9 +87,6 @@ data class KeyboardId(
             if (a == null || b == null) return false
             return a.inputType == b.inputType && a.imeOptions == b.imeOptions && TextUtils.equals(a.privateImeOptions, b.privateImeOptions)
         }
-
-        fun actionName(actionId: Int) = if (actionId == InputTypeUtils.IME_ACTION_CUSTOM_LABEL) "actionCustomLabel"
-            else imeActionName(actionId)
     }
 }
 

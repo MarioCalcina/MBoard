@@ -96,10 +96,6 @@ open class KeyboardBuilder<KP : KeyboardParams>(protected val mContext: Context,
         mParams.mTouchPositionCorrection.setEnabled(false)
     }
 
-    fun setProximityCharsCorrectionEnabled(enabled: Boolean) {
-        mParams.mProximityCharsCorrectionEnabled = enabled
-    }
-
     open fun build(): Keyboard {
         if (mParams.mId.isSplitLayout
                 && mParams.mId.element in KeyboardElement.ALPHABET..KeyboardElement.SYMBOLS_SHIFTED) {

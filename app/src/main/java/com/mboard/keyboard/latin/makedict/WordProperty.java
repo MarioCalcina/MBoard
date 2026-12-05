@@ -120,20 +120,6 @@ public final class WordProperty implements Comparable<WordProperty> {
         }
     }
 
-    // TODO: Remove
-    public ArrayList<WeightedString> getBigrams() {
-        if (null == mNgrams) {
-            return null;
-        }
-        final ArrayList<WeightedString> bigrams = new ArrayList<>();
-        for (final NgramProperty ngram : mNgrams) {
-            if (ngram.mNgramContext.getPrevWordCount() == 1) {
-                bigrams.add(ngram.mTargetWord);
-            }
-        }
-        return bigrams;
-    }
-
     public int getProbability() {
         return mProbabilityInfo.mProbability;
     }

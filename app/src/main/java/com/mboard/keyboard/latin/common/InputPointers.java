@@ -52,13 +52,6 @@ public final class InputPointers {
         mTimes.addAt(index, time);
     }
 
-    public void addPointer(final int x, final int y, final int pointerId, final int time) {
-        mXCoordinates.add(x);
-        mYCoordinates.add(y);
-        mPointerIds.add(pointerId);
-        mTimes.add(time);
-    }
-
     public void set(@NonNull final InputPointers ip) {
         mXCoordinates.set(ip.mXCoordinates);
         mYCoordinates.set(ip.mYCoordinates);

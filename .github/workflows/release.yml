@@ -17,15 +17,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # con etiquetas: sin MBOARD_VERSION, la versión de la app sale de la última (ver app/build.gradle.kts)
 
       - name: Set up JDK
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           java-version: '21'
           distribution: 'temurin'
-
-      - uses: gradle/actions/setup-gradle@v3
+          cache: 'gradle'
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
@@ -46,22 +47,43 @@ jobs:
           MBOARD_KEYSTORE_PASSWORD: ${{ secrets.MBOARD_KEYSTORE_PASSWORD }}
           MBOARD_KEY_ALIAS: ${{ secrets.MBOARD_KEY_ALIAS }}
           MBOARD_KEY_PASSWORD: ${{ secrets.MBOARD_KEY_PASSWORD }}
+          MBOARD_VERSION: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || '' }}
         run: ./gradlew assembleRelease
 
+      - name: SHA-256 checksum
+        working-directory: app/build/outputs/apk/release
+        run: |
+          APK=$(ls *-release*.apk)
+          sha256sum "$APK" > "$APK.sha256"
+          SHA=$(cut -d' ' -f1 "$APK.sha256")
+          BT='`'
+          {
+            echo "**SHA-256** de ${BT}${APK}${BT}:"
+            echo
+            echo "${BT}${SHA}${BT}"
+            echo
+            echo "Para comprobar el APK descargado: ${BT}Get-FileHash ${APK}${BT} en Windows (PowerShell) o ${BT}sha256sum ${APK}${BT} en Linux; el resultado debe coincidir."
+            echo
+          } > "$RUNNER_TEMP/notes.md"
+          cat "$RUNNER_TEMP/notes.md"
+
       - name: Upload APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Mboard-release
-          path: app/build/outputs/apk/release/*-release*.apk
+          path: |
+            app/build/outputs/apk/release/*-release*.apk
+            app/build/outputs/apk/release/*.sha256
 
       - name: Publish GitHub release
         if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" app/build/outputs/apk/release/*-release*.apk --title "Mboard $GITHUB_REF_NAME" --generate-notes
+        # las notas con el SHA-256 van delante de las generadas automáticamente
+        run: gh release create "$GITHUB_REF_NAME" app/build/outputs/apk/release/*-release*.apk app/build/outputs/apk/release/*.sha256 --title "Mboard $GITHUB_REF_NAME" --notes-file "$RUNNER_TEMP/notes.md" --generate-notes
 
       - name: Archive reports for failed job
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: reports
           path: '*/build/reports'

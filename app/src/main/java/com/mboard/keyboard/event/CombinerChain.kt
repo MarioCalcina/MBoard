@@ -115,5 +115,4 @@ class CombinerChain(initialText: String, combiningSpec: String) {
             val s = SpannableStringBuilder(mCombinedText)
             return s.append(mStateFeedback)
         }
-
 }

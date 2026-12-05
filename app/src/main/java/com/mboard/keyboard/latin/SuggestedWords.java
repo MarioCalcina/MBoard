@@ -229,12 +229,6 @@ public class SuggestedWords {
         return suggestionsList;
     }
 
-    public SuggestedWordInfo getAutoCommitCandidate() {
-        if (mSuggestedWordInfoList.size() <= 0) return null;
-        final SuggestedWordInfo candidate = mSuggestedWordInfoList.get(0);
-        return candidate.isEligibleForAutoCommit() ? candidate : null;
-    }
-
     // non-final for testability.
     public static class SuggestedWordInfo {
         public static final int NOT_AN_INDEX = -1;
@@ -340,14 +334,6 @@ public class SuggestedWords {
             return (mKindAndFlags & KIND_FLAG_POSSIBLY_OFFENSIVE) != 0;
         }
 
-        public boolean isExactMatch() {
-            return (mKindAndFlags & KIND_FLAG_EXACT_MATCH) != 0;
-        }
-
-        public boolean isExactMatchWithIntentionalOmission() {
-            return (mKindAndFlags & KIND_FLAG_EXACT_MATCH_WITH_INTENTIONAL_OMISSION) != 0;
-        }
-
         public boolean isAppropriateForAutoCorrection() {
             return (mKindAndFlags & KIND_FLAG_APPROPRIATE_FOR_AUTO_CORRECTION) != 0
                     || (isKindOf(KIND_SHORTCUT) && Settings.getValues().mAutoCorrectShortcuts);
@@ -371,11 +357,6 @@ public class SuggestedWords {
                 mIsEmoji = StringUtilsKt.isEmoji(mWord);
             }
             return mIsEmoji;
-        }
-
-        @Deprecated
-        public Dictionary getSourceDictionary() {
-            return mSourceDict;
         }
 
         public int codePointAt(int i) {
@@ -442,16 +423,4 @@ public class SuggestedWords {
         return isPrediction(mInputStyle);
     }
 
-    /**
-     * @return the {@link SuggestedWordInfo} which corresponds to the word that is originally
-     * typed by the user. Otherwise returns {@code null}. Note that gesture input is not
-     * considered to be a typed word.
-     */
-    public SuggestedWordInfo getTypedWordInfoOrNull() {
-        if (SuggestedWords.INDEX_OF_TYPED_WORD >= size()) {
-            return null;
-        }
-        final SuggestedWordInfo info = getInfo(SuggestedWords.INDEX_OF_TYPED_WORD);
-        return (info.getKind() == SuggestedWordInfo.KIND_TYPED) ? info : null;
-    }
 }

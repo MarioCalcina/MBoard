@@ -36,10 +36,6 @@ public class GestureConsumer {
     private GestureConsumer() {
     }
 
-    public boolean willConsume() {
-        return false;
-    }
-
     public void onInit(final Locale locale, final Keyboard keyboard) {
     }
 
