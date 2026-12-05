@@ -33,7 +33,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Nenavrhovat potenciálně nevhodná slova"</string>
     <string name="autocorrect">"Automatické opravy"</string>
     <string name="auto_correction_summary">"Stisknutím mezerníku a interpunkce se automaticky opravují chybně napsaná slova"</string>
-    <string name="auto_correction_threshold_mode_off">"Vypnuto"</string>
     <string name="auto_correction_threshold_mode_modest">"Mírné"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agresivní"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Velmi agresivní"</string>
@@ -90,7 +89,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Volitelná zkratka"</string>
     <string name="user_dict_settings_edit_dialog_title">"Upravit slovo"</string>
     <string name="user_dict_settings_all_languages">"Pro všechny jazyky"</string>
-    <string name="user_dict_settings_more_languages">"Další jazyky…"</string>
     <string name="settings_category_clipboard_history">Historie schránky</string>
     <string name="settings_category_correction">Opravy</string>
     <string name="select_input_method">"Vybrat metodu zadávání"</string>
@@ -172,7 +170,6 @@
     <string name="prefs_long_press_symbol_for_numpad">Dlouhé stisknutí klávesy se symboly pro numerickou klávesnici</string>
     <string name="popup_order">Zvolit pořadí kláves vyskakovacího okna</string>
     <string name="toolbar_keys">Výběr kláves na panelu nástrojů</string>
-    <string name="prefs_narrow_key_gaps">Zmenšit mezery mezi klávesami</string>
     <string name="button_title_add_custom_layout">Přidat vlastní rozložení</string>
     <string name="setup_step3_action">Konfigurace klávesnice</string>
     <string name="button_select_language">Výběr jazyka</string>
@@ -437,7 +434,6 @@
     <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Funkční klávesy (Khipro)</string>
     <string name="emoji_search_title">Hledat emodži</string>
     <string name="search_field_placeholder">Hledat</string>
-    <string name="ask_later">Zeptat se později</string>
     <string name="timestamp_description">Klávesu času můžete přidat pomocí vlastního rozložení s klávesou „čas“ nebo kódem klávesy -10043</string>
     <string name="prefs_bottom_row_scale">Velikost spodní řady</string>
     <string name="toolbar_swipe_down_to_hide">Skrýt klávesnici posunutím</string>

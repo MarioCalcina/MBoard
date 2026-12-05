@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Visa inte förslag på ord som kan verka stötande"</string>
     <string name="autocorrect">"Autokorrigering"</string>
     <string name="auto_correction_summary">"Blanksteg/skiljetecken rättar felstavning"</string>
-    <string name="auto_correction_threshold_mode_off">"Av"</string>
     <string name="auto_correction_threshold_mode_modest">Måttligt</string>
     <string name="auto_correction_threshold_mode_aggressive">"Aggressivt"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Mycket aggressivt"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Valfri genväg"</string>
     <string name="user_dict_settings_edit_dialog_title">"Redigera ord"</string>
     <string name="user_dict_settings_all_languages">"För alla språk"</string>
-    <string name="user_dict_settings_more_languages">"Fler språk …"</string>
     <string name="settings_category_correction">Korrigeringar</string>
     <string name="settings_category_suggestions">Förslag</string>
     <string name="settings_category_experimental">Experimentella</string>
@@ -197,7 +195,6 @@
     <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Sand</string>
     <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Violett</string>
     <string name="theme_name_user" tools:keep="@string/theme_name_user">Användardefinierat</string>
-    <string name="prefs_narrow_key_gaps">Smala tangentmellanrum</string>
     <string name="prefs_bottom_padding_scale">Skala för avstånd till nederkant</string>
     <string name="split_spacer_scale">Delningsavstånd</string>
     <string name="main_colors">Visa endast huvudfärger</string>

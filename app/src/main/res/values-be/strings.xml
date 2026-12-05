@@ -33,7 +33,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Не прапануйце патэнцыяльна абразлівых слоў"</string>
     <string name="autocorrect">"Аўтавыпраўленне"</string>
     <string name="auto_correction_summary">"Прабелы і пунктуацыйныя знакі дазваляюць аўтаматычна выпраўляць памылкова ўведзеныя словы"</string>
-    <string name="auto_correction_threshold_mode_off">Адкл.</string>
     <string name="auto_correction_threshold_mode_modest">"Сціплы"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Агрэсіўна"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Вельмі агрэсіўна"</string>
@@ -90,7 +89,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Неабавязковая гарачая клавіша"</string>
     <string name="user_dict_settings_edit_dialog_title">"Рэдагаваць слова"</string>
     <string name="user_dict_settings_all_languages">"Для ўсіх моў"</string>
-    <string name="user_dict_settings_more_languages">"Іншыя мовы…"</string>
     <string name="settings_category_clipboard_history">Гісторыя буфера абмену</string>
     <string name="settings_category_correction">Выпраўленні</string>
     <string name="settings_category_suggestions">Прапановы</string>
@@ -147,7 +145,6 @@
     <string name="number_row_summary">Заўсёды паказваць лічбавы радок</string>
     <string name="delete_swipe">Выдаліць свайпам</string>
     <string name="subtype_akkhor_bn_BD">%s (Акхор)</string>
-    <string name="prefs_narrow_key_gaps">Павялічаныя клавішы</string>
     <string name="prefs_keyboard_height_scale">Шкала вышыні клавіятуры</string>
     <string name="url_detection_title">Выяўленне URL-адрасу</string>
     <string name="url_detection_summary">Паспрабаваць выявіць URL-адрасы і падобныя ім радкі, як адно слова</string>

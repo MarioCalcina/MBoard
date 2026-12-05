@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Não sugerir palavras potencialmente ofensivas"</string>
     <string name="autocorrect">"Correção automática"</string>
     <string name="auto_correction_summary">"A barra de espaço e a pontuação corrigem automaticamente palavras com erro de digitação"</string>
-    <string name="auto_correction_threshold_mode_off">"Desativado"</string>
     <string name="auto_correction_threshold_mode_modest">"Moderado"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agressivo"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Muito agressivo"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Atalho opcional"</string>
     <string name="user_dict_settings_edit_dialog_title">"Editar palavra"</string>
     <string name="user_dict_settings_all_languages">"Para todos os idiomas"</string>
-    <string name="user_dict_settings_more_languages">"Mais idiomas…"</string>
     <string name="spell_checker_service_name">Verificação ortográfica Mboard</string>
     <string name="android_spell_checker_settings">Definições de verificação ortográfica Mboard</string>
     <string name="number_row">Número de linha</string>
@@ -311,7 +309,6 @@
     <string name="show_popup_hints">Mostrar dicas funcionais</string>
     <string name="remove_redundant_popups_summary">Suprimir teclas de pop-ups se presentes no layout de base</string>
     <string name="prefs_long_press_symbol_for_numpad">Pressionar tecla de símbolos de numpad</string>
-    <string name="prefs_narrow_key_gaps">Teclas com espaços estreitos</string>
     <string name="after_numpad_and_space">Pressionando enter ou espaço após outras teclas no numpad</string>
     <string name="day_or_night_image">Definir imagem para o modo de dia ou noite?</string>
     <string name="prefs_key_emoji_max_sdk">Substituir versão de Emoji</string>
@@ -461,7 +458,6 @@
     <string name="folded">Dobrado</string>
     <string name="emoji_search_title">Pesquisar emojis</string>
     <string name="search_field_placeholder">Pesquisar</string>
-    <string name="ask_later">Perguntar mais tarde</string>
     <string name="spell_check_suggestions">Mostrar sugestões do verificador ortográfico</string>
     <string name="spell_check_suggestions_summary">Mostrar sugestões ao selecionar uma palavra sublinhada a vermelho. Requer definir a app como verificador ortográfico padrão.</string>
 </resources>

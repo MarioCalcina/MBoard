@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"විභව්‍යව අප්‍රසන්න වචන යෝජනා නොකරන්න"</string>
     <string name="autocorrect">"ස්වයං-නිවැරදි කිරීම"</string>
     <string name="auto_correction_summary">"ඉඩ යතුර සහ විරාම ලකුණ වැරදියට ටයිප් කළ වචන ස්වයංක්‍රියව නිවැරදි කරයි"</string>
-    <string name="auto_correction_threshold_mode_off">"අක්‍රියයි"</string>
     <string name="auto_correction_threshold_mode_modest">"මධ්‍යස්"</string>
     <string name="auto_correction_threshold_mode_aggressive">"ආක්‍රමණකාරී"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"ඉතා ආක්‍රමණකාරී"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"විකල්පමය කෙටිමග"</string>
     <string name="user_dict_settings_edit_dialog_title">"වචනය සංස්කරණය කරන්න"</string>
     <string name="user_dict_settings_all_languages">"සියලු භාෂාවන් සඳහා"</string>
-    <string name="user_dict_settings_more_languages">"තවත් භාෂා…"</string>
     <string name="select_input_method">"ආදාන ක්‍රමයක් තෝරන්න"</string>
     <string name="settings_screen_appearance">"පෙනුම"</string>
     <string name="undo">"අස් කරන්න"</string>

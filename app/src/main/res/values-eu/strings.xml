@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Ez iradoki iraingarria izan daitekeen hitzik"</string>
     <string name="autocorrect">"Zuzenketa automatikoa"</string>
     <string name="auto_correction_summary">Zuriuneak eta puntuak automatikoki zuzentzeko gaizki idatzitako hitzak</string>
-    <string name="auto_correction_threshold_mode_off">"Desaktibatu"</string>
     <string name="auto_correction_threshold_mode_modest">"Zuhurra"</string>
     <string name="auto_correction_threshold_mode_aggressive">Ausarta</string>
     <string name="auto_correction_threshold_mode_very_aggressive">Oso ausarta</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Aukerako lasterbidea"</string>
     <string name="user_dict_settings_edit_dialog_title">"Editatu hitza"</string>
     <string name="user_dict_settings_all_languages">"Hizkuntza guztietan"</string>
-    <string name="user_dict_settings_more_languages">"Hizkuntza gehiago…"</string>
     <string name="settings_category_clipboard_history">Arbelaren historia</string>
     <string name="settings_category_correction">Zuzenketak</string>
     <string name="settings_category_suggestions">Iradokizunak</string>
@@ -177,7 +175,6 @@
     <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Ilunago</string>
     <string name="voice" tools:keep="@string/voice">Ahots sarrera</string>
     <string name="prefs_long_press_symbol_for_numpad">Sakatu luze ikurren tekla teklatu numerikorako</string>
-    <string name="prefs_narrow_key_gaps">Murriztu teklen arteko tarteak</string>
     <string name="prefs_bottom_padding_scale">Beheko betegarriaren eskala</string>
     <string name="layout_symbols" tools:keep="@string/layout_symbols">ikurrak</string>
     <string name="user_dict_settings_add_weight_value">Pisua:</string>
@@ -472,7 +469,6 @@
     <string name="folded">Tolestuta</string>
     <string name="emoji_search_title">Bilatu emojiak</string>
     <string name="search_field_placeholder">Bilatu</string>
-    <string name="ask_later">Galdetu geroago</string>
     <string name="spell_check_suggestions">Erakutsi ortografia zuzentzailearen iradokizunak</string>
     <string name="spell_check_suggestions_summary">Erakutsi iradokizunak azpimarra gorria duen hitz bat hautatzean. Aplikazioa ortografia zuzentzaile lehenetsi gisa ezarri behar da.</string>
 </resources>

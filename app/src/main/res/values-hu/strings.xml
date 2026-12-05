@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">Ne javasoljon feltehetően sértő szavakat</string>
     <string name="autocorrect">"Automatikus javítás"</string>
     <string name="auto_correction_summary">A szóköz és az írásjelek automatikusan kijavítják a rosszul beírt szavakat</string>
-    <string name="auto_correction_threshold_mode_off">"Ki"</string>
     <string name="auto_correction_threshold_mode_modest">"Mérsékelt"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agresszív"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Nagyon agresszív"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">Nem kötelező gyorsbillentyű</string>
     <string name="user_dict_settings_edit_dialog_title">"Szó szerkesztése"</string>
     <string name="user_dict_settings_all_languages">Minden nyelvhez</string>
-    <string name="user_dict_settings_more_languages">"További nyelvek…"</string>
     <string name="settings_category_clipboard_history">Vágólapelőzmények</string>
     <string name="settings_category_correction">Javítások</string>
     <string name="settings_category_suggestions">Javaslatok</string>
@@ -168,7 +166,6 @@
     <string name="full_left" tools:keep="@string/full_left">Teljesen balra</string>
     <string name="up" tools:keep="@string/up">Felfelé</string>
     <string name="show_popup_hints_summary">Tippek megjelenítése, ha egy funkcióbillentyű hosszan tartó megnyomása felugró ablakot nyit meg</string>
-    <string name="prefs_narrow_key_gaps">Keskeny billentyűhézagok</string>
     <string name="localized_number_row">Helyi számsor</string>
     <string name="localized_number_row_summary">A latin számok helyett a helyi számok előnyben részesítése</string>
     <string name="hint_source">Tipp forrásának kiválasztása</string>
@@ -436,7 +433,6 @@
     <string name="emoji_search_title">Emodzsi keresése</string>
     <string name="search_field_placeholder">Keresés</string>
     <string name="timestamp_description">Az időbélyeg kulcsot egy egyéni elrendezéssel adhatja hozzá a „timestamp” kulccsal vagy a -10043 kulcs kóddal</string>
-    <string name="ask_later">Később döntöm el</string>
     <string name="prefs_bottom_row_scale">Alsó sor magassága</string>
     <string name="toolbar_swipe_down_to_hide">Billentyűzet elrejtése ujjmozdulattal</string>
     <string name="toolbar_swipe_down_to_hide_summary">Csúsztassa lefelé az ujját az eszköztáron a billentyűzet bezárásához</string>

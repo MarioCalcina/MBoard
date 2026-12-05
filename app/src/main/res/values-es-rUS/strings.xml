@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"No sugerir posibles palabras ofensivas"</string>
     <string name="autocorrect">"Corrección automática"</string>
     <string name="auto_correction_summary">"La barra espaciadora y las teclas de puntuación insertan automáticamente la palabra corregida"</string>
-    <string name="auto_correction_threshold_mode_off">"Desactivado"</string>
     <string name="auto_correction_threshold_mode_modest">"Moderado"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Intensa"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Muy intensa"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Acceso directo opcional"</string>
     <string name="user_dict_settings_edit_dialog_title">"Editar palabra"</string>
     <string name="user_dict_settings_all_languages">"Todos los idiomas"</string>
-    <string name="user_dict_settings_more_languages">"Más idiomas"</string>
     <string name="enable_clipboard_history">Habilitar historial del portapapeles</string>
     <string name="clipboard_history_retention_time">Tiempo para mantener el historial</string>
     <string name="abbreviation_unit_minutes">%smin.</string>
@@ -210,7 +208,6 @@
     <string name="down" tools:keep="@string/down">Abajo</string>
     <string name="show_popup_hints_summary">Mostrar pistas si al pulsar prolongadamente una tecla se activan funciones adicionales</string>
     <string name="prefs_long_press_symbol_for_numpad">Pulsación larga de la tecla de símbolos para cambiar al teclado numérico</string>
-    <string name="prefs_narrow_key_gaps">Reducir la distancia de las teclas</string>
     <string name="subtype_xdq">Kaitag</string>
     <string name="button_title_add_custom_layout">Añadir diseño personalizado</string>
     <string name="button_load_custom">Cargar archivo</string>

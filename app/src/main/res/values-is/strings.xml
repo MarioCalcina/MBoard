@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">Ekki stinga upp á orðum sem kunna að vera meiðandi eða dónaleg</string>
     <string name="autocorrect">"Sjálfv. leiðrétting"</string>
     <string name="auto_correction_summary">"Bil og greinarmerki leiðrétta sjálfkrafa innsláttarvillur"</string>
-    <string name="auto_correction_threshold_mode_off">"Slökkt"</string>
     <string name="auto_correction_threshold_mode_modest">"Hófleg"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Mikil"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Mjög mikil"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">Valfrjáls stytting</string>
     <string name="user_dict_settings_edit_dialog_title">"Breyta orði"</string>
     <string name="user_dict_settings_all_languages">"Fyrir öll tungumál"</string>
-    <string name="user_dict_settings_more_languages">"Fleiri tungumál…"</string>
     <string name="select_input_method">"Veldu innsláttaraðferð"</string>
     <string name="settings_screen_appearance">"Útlit"</string>
     <string name="undo">"Afturkalla"</string>
@@ -244,7 +242,6 @@
     <string name="secondary_locale">Fjöltyngdur innsláttur</string>
     <string name="localized_number_row">Staðfæra talnaröð</string>
     <string name="show_hints">Birta ábendingar á lyklum</string>
-    <string name="prefs_narrow_key_gaps">Mjó bil milli lykla</string>
     <string name="suggest_clipboard_content">Stinga upp á efni af klippispjaldi</string>
     <string name="layout_error">Villa í framsetningu: %s</string>
     <string name="theme_name_light" tools:keep="@string/theme_name_light">Ljóst</string>
@@ -445,7 +442,6 @@
     <string name="folded">Samanbrotið</string>
     <string name="emoji_search_title">Leita að tákni</string>
     <string name="search_field_placeholder">Leita</string>
-    <string name="ask_later">Spyrja síðar</string>
     <string name="spell_check_suggestions">Birta tillögur um stafsetningu</string>
     <string name="suggest_emojis_summary">Nota emoji-táknasafn í venjulegum tillögum</string>
     <string name="inline_emoji_search">Leit innan texta að emoji-táknum</string>

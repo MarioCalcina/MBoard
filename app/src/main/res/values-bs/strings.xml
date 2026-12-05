@@ -34,7 +34,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Ne predlaži potencijalno uvrjedljive riječi"</string>
     <string name="autocorrect">"Automatsko ispravljanje"</string>
     <string name="auto_correction_summary">"Automatsko ispravljanje grešaka nakon razmaka i interpunkcije"</string>
-    <string name="auto_correction_threshold_mode_off">"Isključeno"</string>
     <string name="auto_correction_threshold_mode_modest">"Srednje"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Napadno"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Veoma napadno"</string>
@@ -91,7 +90,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Opcionalna prečica"</string>
     <string name="user_dict_settings_edit_dialog_title">"Uređivanje riječi"</string>
     <string name="user_dict_settings_all_languages">"Za sve jezike"</string>
-    <string name="user_dict_settings_more_languages">"Više jezika…"</string>
     <string name="select_input_method">"Odaberite način unosa"</string>
     <string name="undo">"Vrati"</string>
     <string name="redo">"Ponovo uradi"</string>

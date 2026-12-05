@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">از پیشنهاد دادن کلمات احتمالاً توهین‌آمیز جلوگیری شود</string>
     <string name="autocorrect">"تصحیح خودکار"</string>
     <string name="auto_correction_summary">کلید فاصله و علائم نگارشی به‌طور خودکار کلمات اشتباه را تصحیح می‌کنند</string>
-    <string name="auto_correction_threshold_mode_off">"خاموش"</string>
     <string name="auto_correction_threshold_mode_modest">ملایم</string>
     <string name="auto_correction_threshold_mode_aggressive">سخت‌گیرانه</string>
     <string name="auto_correction_threshold_mode_very_aggressive">بسیار سخت‌گیرانه</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">میانبر (اختیاری)</string>
     <string name="user_dict_settings_edit_dialog_title">"ویرایش کلمه"</string>
     <string name="user_dict_settings_all_languages">"برای همه زبان‌ها"</string>
-    <string name="user_dict_settings_more_languages">"زبان‌های بیشتر…"</string>
     <string name="settings_no_limit">بدون محدودیت</string>
     <string name="enable_clipboard_history">فعال‌سازی تاریخچه کلیپ‌بورد</string>
     <string name="select_input_method">"انتخاب روش ورودی"</string>
@@ -259,7 +257,6 @@
     <string name="remove_redundant_popups">حذف بازشوهای تکراری</string>
     <string name="remove_redundant_popups_summary">پنهان کردن کلیدهای بازشویی که از قبل در چیدمان اصلی وجود دارند</string>
     <string name="prefs_long_press_symbol_for_numpad">لمس طولانی کلید نمادها برای صفحه اعداد</string>
-    <string name="prefs_narrow_key_gaps">کاهش فاصله بین کلیدها</string>
     <string name="prefs_key_gap_scale">میزان فاصله بین کلیدها</string>
     <string name="prefs_bottom_padding_scale">حاشیه پایین</string>
     <string name="prefs_bottom_row_scale">ارتفاع ردیف پایین</string>
@@ -449,7 +446,6 @@
     <string name="folded">تاشو بسته (Folded)</string>
     <string name="emoji_search_title">جستجوی ایموجی</string>
     <string name="search_field_placeholder">جستجو</string>
-    <string name="ask_later">بعداً بپرس</string>
     <string name="spell_check_suggestions">نمایش پیشنهادات بررسی املایی</string>
     <string name="spell_check_suggestions_summary">نمایش پیشنهادات هنگام انتخاب کلمه‌ای با زیرخط قرمز. نیازمند تنظیم برنامه به عنوان بررسی‌کننده املای پیش‌فرض است.</string>
     <string name="auto_correct_capitalized_suggestions">تصحیح خودکار پیشنهادهای با حرف بزرگ</string>

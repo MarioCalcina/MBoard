@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"सम्भावित आपत्तिजनक शब्दहरू सुझाव नगर्नुहोस्"</string>
     <string name="autocorrect">"स्वतः सुधार"</string>
     <string name="auto_correction_summary">"गल्ती टाइप भएका शब्दहरूलाई स्पेसबार र पङ्चुएसनले स्वचालित रूपमा सच्याउँछन्।"</string>
-    <string name="auto_correction_threshold_mode_off">"बन्द"</string>
     <string name="auto_correction_threshold_mode_modest">"सामान्य"</string>
     <string name="auto_correction_threshold_mode_aggressive">"आक्रामक"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"ज्यादै आक्रामक"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"वैकल्पिक सर्टकट"</string>
     <string name="user_dict_settings_edit_dialog_title">"शब्द सम्पादन गर्नुहोस्"</string>
     <string name="user_dict_settings_all_languages">"सबै भाषाहरूका लागि"</string>
-    <string name="user_dict_settings_more_languages">"थप भाषाहरू…"</string>
     <string name="select_input_method">"निवेश विधि छान्नुहोस्"</string>
     <string name="settings_screen_appearance">"उपस्थिति"</string>
     <string name="undo">"अनडू गर्नुहोस्"</string>

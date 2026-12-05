@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">Non suggerire parole potenzialmente inadatte ai minori</string>
     <string name="autocorrect">"Correzione automatica"</string>
     <string name="auto_correction_summary">Le correzioni sono applicate in automatico all\'inserimento di uno spazio o di un segno di interpunzione</string>
-    <string name="auto_correction_threshold_mode_off">Disattivata</string>
     <string name="auto_correction_threshold_mode_modest">Moderata</string>
     <string name="auto_correction_threshold_mode_aggressive">Aggressiva</string>
     <string name="auto_correction_threshold_mode_very_aggressive">Molto aggressiva</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">Scorciatoia (opzionale)</string>
     <string name="user_dict_settings_edit_dialog_title">"Modifica parola"</string>
     <string name="user_dict_settings_all_languages">"Per tutte le lingue"</string>
-    <string name="user_dict_settings_more_languages">"Altre lingue…"</string>
     <string name="prefs_keyboard_height_scale">Altezza tastiera</string>
     <string name="autospace_after_punctuation">Spazio automatico dopo la punteggiatura</string>
     <string name="more_keys_strip_description">Altri tasti</string>
@@ -187,7 +185,6 @@
     <string name="prefs_always_show_suggestions_summary">Ignora la richiesta di altre applicazioni di disabilitare i suggerimenti (potrebbe causare problemi)</string>
     <string name="switch_language">Cambia lingua</string>
     <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Svuota gli appunti</string>
-    <string name="prefs_narrow_key_gaps">Riduci lo spazio tra i tasti</string>
     <string name="disable_personalized_dicts_message">Attenzione: la disattivazione di questa impostazione cancellerà tutti i dati memorizzati</string>
     <string name="load_gesture_library_button_load">Carica libreria</string>
     <string name="button_load_custom">Carica file</string>
@@ -443,7 +440,6 @@
     <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Tasti funzione (Khipro)</string>
     <string name="emoji_search_title">Trova emoji</string>
     <string name="search_field_placeholder">Cerca</string>
-    <string name="ask_later">Non adesso</string>
     <string name="timestamp_description">Puoi aggiungere un tasto al tuo layout inserendo come valore \'timestamp\' o il codice -10043</string>
     <string name="prefs_bottom_row_scale">Altezza dell\'ultima riga</string>
     <string name="toolbar_swipe_down_to_hide">Nascondi la tastiera con uno swipe</string>

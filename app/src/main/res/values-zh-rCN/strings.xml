@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">屏蔽可能不文明的字词</string>
     <string name="autocorrect">"自动更正"</string>
     <string name="auto_correction_summary">"按空格键和标点可自动更正错别字"</string>
-    <string name="auto_correction_threshold_mode_off">"关闭"</string>
     <string name="auto_correction_threshold_mode_modest">"小改"</string>
     <string name="auto_correction_threshold_mode_aggressive">"大幅改动"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"极大幅度改动"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">可选快捷键</string>
     <string name="user_dict_settings_edit_dialog_title">修改字词</string>
     <string name="user_dict_settings_all_languages">对于所有语言</string>
-    <string name="user_dict_settings_more_languages">"更多语言…"</string>
     <string name="settings_category_suggestions">建议</string>
     <string name="settings_category_miscellaneous">杂项</string>
     <string name="settings_category_clipboard_history">剪贴板历史</string>
@@ -262,7 +260,6 @@
     <string name="toolbar_keys">选择工具栏键</string>
     <string name="clipboard" tools:keep="@string/clipboard">剪贴板</string>
     <string name="clear_clipboard" tools:keep="@string/clear_clipboard">清除剪贴板</string>
-    <string name="prefs_narrow_key_gaps">缩小按键间距</string>
     <string name="load">加载</string>
     <string name="button_load_custom">加载文件</string>
     <string name="setup_step3_action">配置键盘</string>
@@ -438,7 +435,6 @@
     <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">功能键（Khipro）</string>
     <string name="emoji_search_title">搜索表情符号</string>
     <string name="search_field_placeholder">搜索</string>
-    <string name="ask_later">稍后询问</string>
     <string name="timestamp_description">您可以使用自定义布局添加时间戳键，使用“timestamp”键或键码 -10043</string>
     <string name="prefs_bottom_row_scale">底行比例</string>
     <string name="toolbar_swipe_down_to_hide">滑动隐藏键盘</string>

@@ -154,8 +154,6 @@
     <string name="auto_correct_capitalized_suggestions_description">After pressing shift to capitalize suggestions, auto-correct will trigger</string>
     <!-- Option to undo auto correction with backspace -->
     <string name="backspace_reverts_autocorrect">Backspace reverts autocorrect</string>
-    <!-- Option to disable auto correction. -->
-    <string name="auto_correction_threshold_mode_off">Off</string> <!-- todo: use it or remove it -->
     <!-- Option to suggest auto correction suggestions modestly. Auto-corrects only to a word which has small edit distance from typed word. -->
     <string name="auto_correction_threshold_mode_modest">Modest</string>
     <!-- Option to suggest auto correction suggestions aggressively. Auto-corrects to a word which has even large edit distance from typed word. -->
@@ -422,8 +420,6 @@
     <string name="prefs_long_press_keyboard_to_change_lang_summary">Long pressing space key will prompt input method selection menu</string>
     <!-- Title of the setting enabling long press on symbols key to switch to numpad -->
     <string name="prefs_long_press_symbol_for_numpad">Long press symbols key for numpad</string>
-    <!-- Title of the setting for reduced distance between keys, todo: not used any more -->
-    <string name="prefs_narrow_key_gaps">Narrow key gaps</string>
     <!-- Title of the setting for setting distance between keys -->
     <string name="prefs_key_gap_scale">Key gap scale</string>
     <!-- Title of the setting for setting keyboard height -->
@@ -713,8 +709,6 @@ New dictionary:
     <string name="user_dict_settings_edit_dialog_title">Edit word</string>
     <!-- User dictionary settings. The list item to choose to insert a word into the user dictionary for all languages -->
     <string name="user_dict_settings_all_languages">For all languages</string>
-    <!-- User dictionary settings. The text to show for the option that shows the entire list of supported locales to choose one -->
-    <string name="user_dict_settings_more_languages">More languages…</string> <!-- todo: use it or remove it -->
     <!-- Message in user dictionary dialog -->
     <string name="user_dict_word_already_present">This word is already present in the %s user dictionary. Please type another one.</string>
     <!-- User dictionary settings. Text button to add a word -->
@@ -984,8 +978,6 @@ New dictionary:
     <string name="emoji_search_title">Search emoji</string>
     <!-- Placeholder text for search field -->
     <string name="search_field_placeholder">Search</string>
-    <!-- Button to show later -->
-    <string name="ask_later">Ask me later</string>
     <!-- Switch to toggle suggestions when using the spell checker -->
     <string name="spell_check_suggestions">Show spellchecker suggestions</string>
     <!-- Description for toggling suggestions when using the spell checker -->

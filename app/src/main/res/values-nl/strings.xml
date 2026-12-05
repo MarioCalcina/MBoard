@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Geen potentieel aanstootgevende woorden voorstellen"</string>
     <string name="autocorrect">"Autocorrectie"</string>
     <string name="auto_correction_summary">"Met spatiebalk en interpunctie worden verkeerd gespelde woorden automatisch gecorrigeerd"</string>
-    <string name="auto_correction_threshold_mode_off">"Uitgeschakeld"</string>
     <string name="auto_correction_threshold_mode_modest">Bescheiden</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agressief"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Zeer agressief"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Optionele snelkoppeling"</string>
     <string name="user_dict_settings_edit_dialog_title">"Woord bewerken"</string>
     <string name="user_dict_settings_all_languages">"Voor alle talen"</string>
-    <string name="user_dict_settings_more_languages">"Meer talen…"</string>
     <string name="autospace_after_punctuation">Automatische spatie na interpunctie</string>
     <string name="select_input_method">"Invoermethode selecteren"</string>
     <string name="day_night_mode">Automatische dag/nachtmodus</string>
@@ -141,7 +139,6 @@
     <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Roze</string>
     <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Zand</string>
     <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Violet</string>
-    <string name="prefs_narrow_key_gaps">Smalle toetsruimte</string>
     <string name="setup_step3_action">Het toetsenbord configureren</string>
     <string name="split_spacer_scale">Scheidingsruimte</string>
     <string name="language_switch_key_switch_both">Beide</string>
@@ -446,7 +443,6 @@
     <string name="layout_emoji_bottom_row_with_action" tools:keep="@string/layout_emoji_bottom_row_with_action">Emoji onderste rij met actietoets</string>
     <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Klembord onderste rij met actietoets</string>
     <string name="emoji_search_title">Emoji zoeken</string>
-    <string name="ask_later">Vraag het me later</string>
     <string name="toolbar_swipe_down_to_hide">Toetsenbord verbergen door te vegen</string>
     <string name="toolbar_swipe_down_to_hide_summary">Veeg omlaag op de werkbalk om het toetsenbord te sluiten</string>
     <string name="folded">Ingeklapt</string>

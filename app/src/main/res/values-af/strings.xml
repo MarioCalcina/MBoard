@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Moenie potensieel aanstootlike woorde voorstel nie"</string>
     <string name="autocorrect">"Outokorrigering"</string>
     <string name="auto_correction_summary">"Spasiebalk en leestekens korrigeer outomaties woorde wat verkeerd gespel is"</string>
-    <string name="auto_correction_threshold_mode_off">"Af"</string>
     <string name="auto_correction_threshold_mode_modest">"Matig"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Aggressief"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Baie aggressief"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Opsionele kortpad"</string>
     <string name="user_dict_settings_edit_dialog_title">"Redigeer woord"</string>
     <string name="user_dict_settings_all_languages">"Vir alle tale"</string>
-    <string name="user_dict_settings_more_languages">"Nog tale…"</string>
     <string name="settings_category_clipboard_history">Knipbord geskiedenis</string>
     <string name="settings_category_suggestions">Voorstelle</string>
     <string name="settings_category_experimental">Eksperimenteel</string>

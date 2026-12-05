@@ -33,7 +33,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Не пропонувати потенційно образливі слова"</string>
     <string name="autocorrect">"Автовиправлення"</string>
     <string name="auto_correction_summary">"Пробіл і пунктуація автоматично виправляють слова з помилками"</string>
-    <string name="auto_correction_threshold_mode_off">"Вимк."</string>
     <string name="auto_correction_threshold_mode_modest">"Помірне"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Активне"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Дуже активне"</string>
@@ -90,7 +89,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Необов’язковий ярлик"</string>
     <string name="user_dict_settings_edit_dialog_title">Редагувати слово</string>
     <string name="user_dict_settings_all_languages">Для всіх мов</string>
-    <string name="user_dict_settings_more_languages">"Інші мови…"</string>
     <string name="ime_settings">Налаштування Mboard</string>
     <string name="day_night_mode_summary">Вигляд наслідує системні налаштування</string>
     <string name="autospace_after_punctuation_summary">Автоматично вставляти пробіл після знаків пунктуації під час введення нового слова</string>
@@ -146,7 +144,6 @@
     <string name="prefs_long_press_keyboard_to_change_lang">Змінювати метод введення клавішею пробіл</string>
     <string name="prefs_long_press_keyboard_to_change_lang_summary">Довге натискання клавіші пробіл виводить меню вибору способу введення</string>
     <string name="spell_checker_service_name">Перевірка правопису Mboard</string>
-    <string name="prefs_narrow_key_gaps">Збільшені клавіші</string>
     <string name="delete_swipe">Видаляти ковзанням</string>
     <string name="delete_swipe_summary">Проведіть пальцем по клавіші видалення, щоб виділити і вилучити більші фрагменти тексту за раз</string>
     <string name="url_detection_title">Виявлення URL-адреси</string>
@@ -429,7 +426,6 @@
     <string name="name_invalid">Недійсне ім\'я</string>
     <string name="custom_subtype">Власний макет</string>
     <string name="landscape">Горизонтальна</string>
-    <string name="ask_later">Спитати пізніше</string>
     <string name="clipboard_history_pinned_first">Показувати прикріплені об\'єкти вгорі</string>
     <string name="inline_emoji_search">Вбудований пошук емодзі</string>
     <string name="inline_emoji_search_summary">Запропонуйте лише емодзі, коли слову передує двокрапка</string>

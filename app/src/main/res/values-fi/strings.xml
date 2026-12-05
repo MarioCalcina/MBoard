@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">Älä ehdota mahdollisesti loukkaavia sanoja</string>
     <string name="autocorrect">"Autom. korjaus"</string>
     <string name="auto_correction_summary">"Välilyönti ja -merkit korjaavat väärinkirjoitetut sanat"</string>
-    <string name="auto_correction_threshold_mode_off">"Ei käytössä"</string>
     <string name="auto_correction_threshold_mode_modest">"Osittainen"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Aggressiivinen"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Hyvin aggressiivinen"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Valinnainen pikanäppäin"</string>
     <string name="user_dict_settings_edit_dialog_title">"Muokkaa sanaa"</string>
     <string name="user_dict_settings_all_languages">"Kaikille kielille"</string>
-    <string name="user_dict_settings_more_languages">"Lisää kieliä…"</string>
     <string name="select_input_method">"Valitse syöttötapa"</string>
     <string name="settings_screen_appearance">Ulkoasu</string>
     <string name="undo">"Kumoa"</string>
@@ -154,7 +152,6 @@
     <string name="backup_restore_message">Tallenna tai lataa tiedosto. Varoitus: palauttaminen ylikirjoittaa olemassa olevan datan</string>
     <string name="license">Avoimen lähdekoodin lisenssi</string>
     <string name="prefs_keyboard_height_scale">Näppäimistön korkeusskaalaus</string>
-    <string name="prefs_narrow_key_gaps">Kapeat näppäinvälit</string>
     <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Leikepöydän alarivi</string>
     <string name="user_dict_add_word_button">Lisää sana</string>
     <string name="theme_name_light" tools:keep="@string/theme_name_light">Vaalea</string>

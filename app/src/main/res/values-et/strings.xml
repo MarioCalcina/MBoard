@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Ära soovita potentsiaalselt solvavaid sõnu"</string>
     <string name="autocorrect">"Automaatne korrigeerimine"</string>
     <string name="auto_correction_summary">Tühik ja kirjavahemärgid parandavad kirjavigadega sõnad</string>
-    <string name="auto_correction_threshold_mode_off">"Väljas"</string>
     <string name="auto_correction_threshold_mode_modest">"Mõõdukas"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agressiivne"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Väga agressiivne"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Valikuline otsetee"</string>
     <string name="user_dict_settings_edit_dialog_title">"Sõna muutmine"</string>
     <string name="user_dict_settings_all_languages">"Kõikides keeltes"</string>
-    <string name="user_dict_settings_more_languages">"Rohkem keeli …"</string>
     <string name="select_input_method">"Valige sisestusmeetod"</string>
     <string name="undo">"Võta tagasi"</string>
     <string name="redo">"Tee uuesti"</string>
@@ -223,7 +221,6 @@
     <string name="layout_error">Klahvistiku paigutuse viga: %s</string>
     <string name="pinned_toolbar_keys">Vali esiletõstetud tööriistariba nupud</string>
     <string name="quick_pin_toolbar_keys_summary">Selle valiku kasutamisega blokeerid muud pikast vajutusest avanevad tegevused, välja arvatud need mille oled esile tõstnud</string>
-    <string name="prefs_narrow_key_gaps">Kitsaste klahvide vahed</string>
     <string name="prefs_bottom_padding_scale">Alumiste veeriste mõõtkava</string>
     <string name="prefs_long_press_symbol_for_numpad">Sümbolklahvi pika vajutusega avaneb numbriline klahvistik</string>
     <string name="show_popup_hints">Näita funktsionaalseid vihjeid</string>
@@ -439,7 +436,6 @@
     <string name="prefs_bottom_row_scale">Alumise rea mõõtkava</string>
     <string name="emoji_search_title">Otsi emojit</string>
     <string name="search_field_placeholder">Otsi</string>
-    <string name="ask_later">Küsi minult hiljem</string>
     <string name="folded">Kokkulapatud</string>
     <string name="custom_punctuation_suggestions">Seadista kirjavahemärkide tarvituse reeglid</string>
     <string name="space_swipe_touchpad_mode_entry">Puuteplaadi režiim</string>

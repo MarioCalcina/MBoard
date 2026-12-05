@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Jangan sarankan kata yang berpotensi menyinggung"</string>
     <string name="autocorrect">"Koreksi otomatis"</string>
     <string name="auto_correction_summary">"Bilah spasi dan tanda baca secara otomatis dikoreksi pada kata yang salah ketik"</string>
-    <string name="auto_correction_threshold_mode_off">"Mati"</string>
     <string name="auto_correction_threshold_mode_modest">"Sederhana"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agresif"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Sangat agresif"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Pintasan opsional"</string>
     <string name="user_dict_settings_edit_dialog_title">"Edit kata"</string>
     <string name="user_dict_settings_all_languages">"Untuk semua bahasa"</string>
-    <string name="user_dict_settings_more_languages">"Bahasa lainnya…"</string>
     <string name="prefs_keyboard_height_scale">Skala tinggi keyboard</string>
     <string name="delete_swipe">Gestur hapus</string>
     <string name="delete_swipe_summary">Sentuh dan geser ke kiri pada tombol hapus untuk menghapus beberapa huruf/kata sekaligus</string>
@@ -178,7 +176,6 @@
     <string name="right" tools:keep="@string/right">Kanan</string>
     <string name="up" tools:keep="@string/up">Atas</string>
     <string name="show_popup_hints_summary">Tampilkan petunjuk jika menekan suatu tombol dengan lama memicu fungsi tambahan</string>
-    <string name="prefs_narrow_key_gaps">Sempitkan jarak antara tombol</string>
     <string name="prefs_bottom_padding_scale">Skala bantalan bawah</string>
     <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Final)</string>
     <string name="button_load_custom">Muat file</string>
@@ -442,6 +439,5 @@
     <string name="landscape">Lanskap</string>
     <string name="emoji_search_title">Cari emoji</string>
     <string name="search_field_placeholder">Cari</string>
-    <string name="ask_later">Tanya saya nanti</string>
     <string name="spell_check_suggestions">Tampilkan saran pengecekan ejaan</string>
 </resources>

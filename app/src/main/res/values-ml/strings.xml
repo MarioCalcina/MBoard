@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"നിന്ദ്യമാകാനിടയുള്ള വാക്കുകൾ നിർദ്ദേശിക്കരുത്"</string>
     <string name="autocorrect">"സ്വയം തിരുത്തൽ"</string>
     <string name="auto_correction_summary">"തെറ്റായി ടൈപ്പുചെയ്‌ത വാക്കുകളിൽ സ്‌പെയ്‌സ് ബാറും ചിഹ്‌നവും സ്വയമേവ തിരുത്തുന്നു"</string>
-    <string name="auto_correction_threshold_mode_off">"ഓഫാക്കുക"</string>
     <string name="auto_correction_threshold_mode_modest">"മിതമായി"</string>
     <string name="auto_correction_threshold_mode_aggressive">"നിർബന്ധിതമായി"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"വളരെ നിർബന്ധിതമായി"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"ഓപ്‌ഷണൽ കുറുക്കുവഴി"</string>
     <string name="user_dict_settings_edit_dialog_title">"പദം എഡിറ്റുചെയ്യുക"</string>
     <string name="user_dict_settings_all_languages">"എല്ലാ ഭാഷകൾക്കുമായി"</string>
-    <string name="user_dict_settings_more_languages">"കൂടുതൽ ഭാഷകൾ…"</string>
     <string name="settings_category_miscellaneous">വിവിധ</string>
     <string name="settings_no_limit">പരിധിയില്ല</string>
     <string name="clipboard_history_retention_time">ചരിത്രം സൂക്ഷിക്കുന്ന സമയം</string>

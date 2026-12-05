@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"אל תציע מילים שעלולות להיות פוגעניות"</string>
     <string name="autocorrect">"תיקון אוטומטי"</string>
     <string name="auto_correction_summary">"מקש הרווח ופיסוק מתקנים אוטומטית שגיאות הקלדה"</string>
-    <string name="auto_correction_threshold_mode_off">"כבוי"</string>
     <string name="auto_correction_threshold_mode_modest">"מצומצם"</string>
     <string name="auto_correction_threshold_mode_aggressive">"מחמיר"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"מחמיר מאוד"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"קיצור דרך אופציונלי"</string>
     <string name="user_dict_settings_edit_dialog_title">"עריכת מילה"</string>
     <string name="user_dict_settings_all_languages">"לכל השפות"</string>
-    <string name="user_dict_settings_more_languages">"עוד שפות…"</string>
     <string name="settings_no_limit">ללא גבול</string>
     <string name="abbreviation_unit_minutes">%smin</string>
     <string name="enable_clipboard_history">הפעל את היסטוריית הלוח</string>
@@ -181,7 +179,6 @@
     <string name="load_gesture_library_button_delete">מחיקת ספריה</string>
     <string name="language_and_layouts_title">שפות ופריסות</string>
     <string name="toolbar_keys">בחירת כפתורי סרגל הכלים</string>
-    <string name="prefs_narrow_key_gaps">מרווחי צרים בין המקשים</string>
     <string name="localized_number_row">תרגום שורת המספרים</string>
     <string name="popup_keys_number" tools:keep="@string/popup_keys_number">שורת מספרים</string>
     <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">שפה (עדיפות)</string>
@@ -434,7 +431,6 @@
     <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">פקדים פונקציונליים (Khipro)</string>
     <string name="emoji_search_title">חיפוש אמוג׳י</string>
     <string name="search_field_placeholder">חיפוש</string>
-    <string name="ask_later">לשאול אותי מאוחר יותר</string>
     <string name="timestamp_description">באפשרותך להוסיף את מקש חתימת-הזמן לשימוש בפריסה מותאמת עם מקש \'timestamp\', או קוד מקש -10043</string>
     <string name="prefs_bottom_row_scale">קנה-מידה של השורה התחתונה</string>
     <string name="toolbar_swipe_down_to_hide">החלקה להסתרת המקלדת</string>

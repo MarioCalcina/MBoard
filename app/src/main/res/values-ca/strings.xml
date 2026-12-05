@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"No suggereixis paraules potencialment ofensives"</string>
     <string name="autocorrect">Autocorrecció</string>
     <string name="auto_correction_summary">"Tecla d\'espai i signes de puntuació corregeixen paraules amb errors"</string>
-    <string name="auto_correction_threshold_mode_off">"Desactiva"</string>
     <string name="auto_correction_threshold_mode_modest">"Moderada"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agressiu"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Molt agressiu"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Drecera opcional"</string>
     <string name="user_dict_settings_edit_dialog_title">"Edició de la paraula"</string>
     <string name="user_dict_settings_all_languages">"Per a tots els idiomes"</string>
-    <string name="user_dict_settings_more_languages">"Més idiomes…"</string>
     <string name="settings_category_clipboard_history">Historial del porta-retalls</string>
     <string name="settings_no_limit">Sense límit</string>
     <string name="enable_clipboard_history_summary">Si es desactiva, la tecla del porta-retalls enganxarà el contingut del porta-retalls si n\'hi ha</string>
@@ -194,7 +192,6 @@
     <string name="layout_symbols" tools:keep="@string/layout_symbols">Símbols</string>
     <string name="load">Carrega</string>
     <string name="show_popup_keys_title">Mostra més lletres amb signes diacrítics a l\'ampliació</string>
-    <string name="prefs_narrow_key_gaps">Reduir els espais entre tecles</string>
     <string name="edit_layout">Toca per editar la disposició en brut</string>
     <string name="delete_layout">Suprimir realment la disposició personalitzada %s?</string>
     <string name="layout_error">Error de disposició: %s</string>
@@ -461,7 +458,6 @@
     <string name="toolbar_only_with_hw_keyboard">Mostra només la barra d\'eines amb un teclat físic</string>
     <string name="toolbar_only_with_hw_keyboard_summary">Encara cal activar la visualització del teclat virtual a la configuració del sistema</string>
     <string name="folded">Plegat</string>
-    <string name="ask_later">Pregunta-m\'ho més tard</string>
     <string name="spell_check_suggestions">Mostra els suggeriments del corrector ortogràfic</string>
     <string name="spell_check_suggestions_summary">Mostra suggeriments en seleccionar una paraula subratllada en vermell. Cal establir l\'aplicació com a corrector ortogràfic predeterminat.</string>
 </resources>

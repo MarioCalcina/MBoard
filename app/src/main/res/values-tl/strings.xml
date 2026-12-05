@@ -33,7 +33,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Huwag magmungkahi ng mga maaaring nakakapanakit na salita"</string>
     <string name="autocorrect">"Auto na pagwawasto"</string>
     <string name="auto_correction_summary">"Awtomatikong tinatama ng spacebar at bantas ang maling na-type"</string>
-    <string name="auto_correction_threshold_mode_off">"Naka-off"</string>
     <string name="auto_correction_threshold_mode_modest">"Modest"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agresibo"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Napaka-agresibo"</string>
@@ -90,7 +89,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Opsyonal na shortcut"</string>
     <string name="user_dict_settings_edit_dialog_title">"I-edit ang salita"</string>
     <string name="user_dict_settings_all_languages">"Para sa lahat ng wika"</string>
-    <string name="user_dict_settings_more_languages">"Higit pang mga wika…"</string>
     <string name="select_input_method">"Pumili ng pamamaraan ng pag-input"</string>
     <string name="undo">"I-undo"</string>
     <string name="redo">"Gawing muli"</string>

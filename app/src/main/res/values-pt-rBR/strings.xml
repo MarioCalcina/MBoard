@@ -26,7 +26,6 @@
     <string name="prefs_block_potentially_offensive_title">Bloquear palavras ofensivas</string>
     <string name="prefs_block_potentially_offensive_summary">Não sugerir palavras potencialmente ofensivas</string>
     <string name="autocorrect">Correção automática</string>
-    <string name="auto_correction_threshold_mode_off">Desligado</string>
     <string name="auto_correction_threshold_mode_modest">Modesto</string>
     <string name="auto_correction_threshold_mode_aggressive">Agressivo</string>
     <string name="auto_correction_threshold_mode_very_aggressive">Muito agressivo</string>
@@ -79,7 +78,6 @@
     <string name="user_dict_settings_add_locale_option_name">Idioma:</string>
     <string name="user_dict_settings_edit_dialog_title">Editar palavra</string>
     <string name="user_dict_settings_all_languages">Para todos os idiomas</string>
-    <string name="user_dict_settings_more_languages">Mais idiomas…</string>
     <string name="key_borders">Bordas nas teclas</string>
     <string name="spell_checker_service_name">Verificador ortográfico do Mboard</string>
     <string name="android_spell_checker_settings">Configurações do verificador ortográfico do Mboard</string>
@@ -133,7 +131,6 @@
     <string name="restore_error">Erro restaurando o backup: %s</string>
     <string name="button_backup">Fazer backup</string>
     <string name="button_restore">Restaurar</string>
-    <string name="prefs_narrow_key_gaps">Teclas com espaços estreitos</string>
     <string name="secondary_locale">Digitação multilinguagem</string>
     <string name="load_gesture_library">Carregar biblioteca de digitação por gestos</string>
     <string name="load_gesture_library_summary">Fornece uma biblioteca nativa para permitir a digitação por gestos</string>
@@ -441,7 +438,6 @@
     <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Fileira inferior da área de transferência com tecla de ação</string>
     <string name="number_row_in_symbols">Mostrar linha de números no modo de símbolos</string>
     <string name="custom_emoji_font">Definir fonte de emojis personalizada a partir de um arquivo</string>
-    <string name="ask_later">Me Pergunte depois</string>
     <string name="search_field_placeholder">Busca</string>
     <string name="emoji_search_title">Buscar emoji</string>
     <string name="timestamp_description">­Você pode adicionar a tecla de carimbo de data/hora usando um layout personalizado com a tecla ‘timestamp’ ou o código de tecla -10043.</string>

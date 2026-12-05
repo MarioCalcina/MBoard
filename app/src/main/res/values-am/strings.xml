@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"አጸያፊ ሊሆኑ የሚችሉ ቃላትን አትጠቁም"</string>
     <string name="autocorrect">"በራስ-ማስተካከል"</string>
     <string name="auto_correction_summary">"የቦታ ቁልፍ እና ሥርዓተ ነጥብ በስህተት የተተየቡ ቃላትን  በራስሰር ያስተካክላሉ ።"</string>
-    <string name="auto_correction_threshold_mode_off">"ውጪ"</string>
     <string name="auto_correction_threshold_mode_modest">"መጠነኛ"</string>
     <string name="auto_correction_threshold_mode_aggressive">"ኃይለኛ"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"በጣም ኃይለኛ"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"አማራጭ አቋራጭ"</string>
     <string name="user_dict_settings_edit_dialog_title">"ቃሉን አርትዕ"</string>
     <string name="user_dict_settings_all_languages">"ለሁሉም ቋንቋዎች"</string>
-    <string name="user_dict_settings_more_languages">"ተጨማሪ ቋንቋዎች…"</string>
     <string name="select_input_method">"የግቤት ስልት ምረጥ"</string>
     <string name="undo">"ቀልብስ"</string>
     <string name="redo">"ድገም"</string>

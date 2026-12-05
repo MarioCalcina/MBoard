@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"संभावित आपत्तिजनक शब्दों का सुझाव न दें"</string>
     <string name="autocorrect">"अपने-आप सुधार"</string>
     <string name="auto_correction_summary">"Spacebar और विराम चिह्न गलत लिखे गए शब्‍दों को स्‍वचालित रूप से ठीक करते हैं"</string>
-    <string name="auto_correction_threshold_mode_off">"बंद"</string>
     <string name="auto_correction_threshold_mode_modest">"साधारण"</string>
     <string name="auto_correction_threshold_mode_aggressive">"तेज़"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"बहुत तेज़"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"वैकल्पिक शॉर्टकट"</string>
     <string name="user_dict_settings_edit_dialog_title">"शब्द बदलें"</string>
     <string name="user_dict_settings_all_languages">"सभी भाषाओं के लिए"</string>
-    <string name="user_dict_settings_more_languages">"ज़्यादा भाषाएं…"</string>
     <string name="select_input_method">"इनपुट का तरीका चुनें"</string>
     <string name="undo">"वापस लाएं"</string>
     <string name="redo">"फिर से करें"</string>

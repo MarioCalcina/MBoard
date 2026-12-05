@@ -204,7 +204,7 @@ class GestureLayout(codePoints: IntArray, centerX: FloatArray, centerY: FloatArr
     private val keyY = centerY.copyOf()
     val keyCount = keyX.size
     private val keyByCodePoint = HashMap<Int, Int>().apply {
-        codePoints.forEachIndexed { index, codePoint -> putIfAbsent(Character.toLowerCase(codePoint), index) }
+        codePoints.forEachIndexed { index, codePoint -> getOrPut(Character.toLowerCase(codePoint)) { index } } // putIfAbsent needs API 24
     }
     // letters of words, mapped to keys; letters that are not on the keyboard (like é on a keyboard without é key)
     // use the key of the letter without accent

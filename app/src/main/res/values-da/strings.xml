@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Foreslå ikke potentielt stødende ord"</string>
     <string name="autocorrect">"Automatisk rettelse"</string>
     <string name="auto_correction_summary">Mellemrumstast og skilletegn retter automatisk forkerte ord</string>
-    <string name="auto_correction_threshold_mode_off">"Fra"</string>
     <string name="auto_correction_threshold_mode_modest">"Moderat"</string>
     <string name="auto_correction_threshold_mode_aggressive">Aggressiv</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Maksimal"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Valgfri genvej"</string>
     <string name="user_dict_settings_edit_dialog_title">"Rediger ord"</string>
     <string name="user_dict_settings_all_languages">Til alle sprog</string>
-    <string name="user_dict_settings_more_languages">"Flere sprog…"</string>
     <string name="settings_category_clipboard_history">Historik for udklipsholder</string>
     <string name="settings_category_correction">Rettelser</string>
     <string name="settings_category_suggestions">Forslag</string>

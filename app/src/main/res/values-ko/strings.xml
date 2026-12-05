@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"불쾌감을 줄 수 있는 단어는 추천하지 않음"</string>
     <string name="autocorrect">자동 교정</string>
     <string name="auto_correction_summary">스페이스 바와 문장부호 키로 오타를 자동으로 교정</string>
-    <string name="auto_correction_threshold_mode_off">사용 안 함</string>
     <string name="auto_correction_threshold_mode_modest">"약"</string>
     <string name="auto_correction_threshold_mode_aggressive">"강력"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"매우 강력"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">선택적 단축어</string>
     <string name="user_dict_settings_edit_dialog_title">"단어 수정"</string>
     <string name="user_dict_settings_all_languages">"모든 언어"</string>
-    <string name="user_dict_settings_more_languages">"더보기…"</string>
     <string name="autospace_after_punctuation">마침표 후 자동 띄어쓰기</string>
     <string name="autospace_after_punctuation_summary">새로운 단어를 입력할 때 마침표가 앞에 있다면 자동으로 띄어쓰기</string>
     <string name="select_input_method">"입력 방법 선택"</string>
@@ -265,7 +263,6 @@
     <string name="select_color_key_background">키 배경</string>
     <string name="select_color_functional_key_background">기능 키 배경</string>
     <string name="select_color_spacebar_background">스페이스바 배경</string>
-    <string name="prefs_narrow_key_gaps">키 간격 좁게</string>
     <string name="prefs_key_gap_scale">키 간격 크기</string>
     <string name="prefs_bottom_padding_scale">하단 공백 크기</string>
     <string name="prefs_bottom_row_scale">하단 행 크기</string>
@@ -418,7 +415,6 @@
     <string name="folded">접힘</string>
     <string name="emoji_search_title">이모지 검색</string>
     <string name="search_field_placeholder">검색</string>
-    <string name="ask_later">나중에</string>
     <string name="auto_correct_shortcuts">단축어 자동 교정</string>
     <string name="auto_correct_shortcuts_summary">켜면 자동 교정이 단축어를 단어로 대치</string>
     <string name="auto_correct_capitalized_suggestions">대문자화 제안 자동 교정</string>

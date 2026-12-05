@@ -33,7 +33,6 @@
     <string name="prefs_block_potentially_offensive_summary">"ຫ້າມແນະນຳຄຳທີ່ບໍ່ສຸພາບ"</string>
     <string name="autocorrect">"ໂຕຊ່ວຍສະກົດຄຳ"</string>
     <string name="auto_correction_summary">"ການຍະຫວ່າງ ແລະ ການໃສ່ເຄື່ອງໝາຍຈະຖືກປ່ຽນແປງໃຫ້ຖືກຕ້ອງ ໃນຄຳທີ່ພິມຜິດໂດຍອັດຕະໂນມັດ"</string>
-    <string name="auto_correction_threshold_mode_off">"ປິດ"</string>
     <string name="auto_correction_threshold_mode_modest">"ປານກາງ"</string>
     <string name="auto_correction_threshold_mode_aggressive">"ສູງ"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"ສູງສຸດ"</string>
@@ -90,7 +89,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"ຕົວເລືອກທາງລັດ"</string>
     <string name="user_dict_settings_edit_dialog_title">"ແກ້ໄຂຄຳສັບ"</string>
     <string name="user_dict_settings_all_languages">"ສໍາ​ລັບ​ທຸກໆ​ພາ​ສາ"</string>
-    <string name="user_dict_settings_more_languages">"ພາສາອື່ນໆ…"</string>
     <string name="select_input_method">"ເລືອກຮູບແບບການປ້ອນ"</string>
     <string name="settings_screen_appearance">"​ຮູບ​ແບບ​ໜ້າ​ຕາ"</string>
     <string name="redo">"ເຮັດໃໝ່"</string>

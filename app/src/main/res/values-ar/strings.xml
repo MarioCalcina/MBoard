@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"عدم اقتراح كلمات محتمل أن تكون مسيئة"</string>
     <string name="autocorrect">"التصحيح التلقائي"</string>
     <string name="auto_correction_summary">"تؤدي المسافة والترقيم إلى تصحيح الكلمات المكتوبة بشكل غير صحيح"</string>
-    <string name="auto_correction_threshold_mode_off">أوقف</string>
     <string name="auto_correction_threshold_mode_modest">"معتدل"</string>
     <string name="auto_correction_threshold_mode_aggressive">"صارم"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"شديد الصرامة"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"اختصار اختياري"</string>
     <string name="user_dict_settings_edit_dialog_title">"تعديل كلمة"</string>
     <string name="user_dict_settings_all_languages">"لجميع اللغات"</string>
-    <string name="user_dict_settings_more_languages">"مزيد من اللغات…"</string>
     <string name="show_emoji_key">مفتاح الرموز التعبيرية</string>
     <string name="settings_no_limit">بلا حدود</string>
     <string name="ime_settings">إعدادات Mboard</string>
@@ -187,7 +185,6 @@
     <string name="voice" tools:keep="@string/voice">الإدخال الصوتي</string>
     <string name="select_word" tools:keep="@string/select_word">اختر كلمة</string>
     <string name="one_handed" tools:keep="@string/one_handed">وضع اليد الواحدة</string>
-    <string name="prefs_narrow_key_gaps">تقليص المسافة ما بين الأزرار</string>
     <string name="button_load_custom">تحميل ملف</string>
     <string name="layout_symbols_shifted">المزيد من الرموز</string>
     <string name="button_title_add_custom_layout">أضف تخطيط مخصّص</string>
@@ -444,7 +441,6 @@
     <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">المفاتيح الوظيفية (خِيبرو)</string>
     <string name="emoji_search_title">ابحث في الرموز التعبيرية</string>
     <string name="search_field_placeholder">ابحث</string>
-    <string name="ask_later">اسألني لاحقًا</string>
     <string name="timestamp_description">يمكنك إضافة مفتاح الطابع الزمني باستخدام تخطيط مخصص مع مفتاح \'timestamp\'، أو رمز المفتاح -10043</string>
     <string name="prefs_bottom_row_scale">مقياس الصف السفلي</string>
     <string name="toolbar_swipe_down_to_hide">أخفِ لوحة المفاتيح بالسحب</string>

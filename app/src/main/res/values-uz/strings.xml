@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Haqoratomuz so‘zlar taklif qilinmasin"</string>
     <string name="autocorrect">"Avtomatik tuzatish"</string>
     <string name="auto_correction_summary">"Tinish belgisi kiritilganda yoki bo‘sh joy qoldirilganda, xato so‘zni avtomatik tuzatish"</string>
-    <string name="auto_correction_threshold_mode_off">"O‘ch."</string>
     <string name="auto_correction_threshold_mode_modest">"O‘rtacha"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Juda faol"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Juda faol"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Ibora uchun qisqartma (ixtiyoriy)"</string>
     <string name="user_dict_settings_edit_dialog_title">"So‘zni tahrirlash"</string>
     <string name="user_dict_settings_all_languages">"Barcha tillar uchun"</string>
-    <string name="user_dict_settings_more_languages">"Ko‘proq tillar…"</string>
     <string name="settings_category_clipboard_history">Bufer tarixi</string>
     <string name="show_emoji_key">Emoji kaliti</string>
     <string name="select_input_method">"Matn kiritish usulini tanlang"</string>

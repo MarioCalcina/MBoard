@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Ne predlaži potencijalno uvredljive riječi"</string>
     <string name="autocorrect">"Automatski ispravak"</string>
     <string name="auto_correction_summary">"Razmak i interpunkcija automatski ispravljaju krive riječi"</string>
-    <string name="auto_correction_threshold_mode_off">"Isključeno"</string>
     <string name="auto_correction_threshold_mode_modest">"Skromno"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agresivno"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Vrlo agresivno"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Neobavezni prečac"</string>
     <string name="user_dict_settings_edit_dialog_title">"Uređivanje riječi"</string>
     <string name="user_dict_settings_all_languages">"Za sve jezike"</string>
-    <string name="user_dict_settings_more_languages">"Više jezika…"</string>
     <string name="spell_checker_service_name">Mboard provjera pravopisa</string>
     <string name="android_spell_checker_settings">Postavke Mboard provjere pravopisa</string>
     <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
@@ -255,7 +253,6 @@
     <string name="page_up" tools:keep="@string/page_up">Stranica gore</string>
     <string name="page_down" tools:keep="@string/page_down">Stranica dolje</string>
     <string name="prefs_long_press_symbol_for_numpad">Dugi pritisak na tipku simbola za brojčanik</string>
-    <string name="prefs_narrow_key_gaps">Uski razmak tipki</string>
     <string name="prefs_bottom_padding_scale">Veličina odmaka dna</string>
     <string name="prefs_side_padding_scale">Veličina odmaka strana</string>
     <string name="prefs_font_scale">Veličina fonta tipkovnice</string>
@@ -461,7 +458,6 @@
     <string name="toolbar_only_with_hw_keyboard">Prikaži samo alatnu traku uz fizičku tipkovnicu</string>
     <string name="toolbar_only_with_hw_keyboard_summary">I dalje morate omogućiti prikaz virtualne tipkovnice u postavkama sustava</string>
     <string name="folded">Preklopljeno</string>
-    <string name="ask_later">Pitaj me kasnije</string>
     <string name="spell_check_suggestions">Prikaži prijedloge provjere pravopisa</string>
     <string name="spell_check_suggestions_summary">Prikazuje prijedloge kada se odabere riječ podcrtana crvenom bojom. Zahtijeva postavljanje aplikacije kao zadanog alata za provjeru pravopisa.</string>
 </resources>

@@ -33,7 +33,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Не предлагать слова, которые могут быть сочтены оскорбительными"</string>
     <string name="autocorrect">"Автоисправление"</string>
     <string name="auto_correction_summary">"Автоматическое исправление опечаток при вводе знака препинания или пробела"</string>
-    <string name="auto_correction_threshold_mode_off">Откл.</string>
     <string name="auto_correction_threshold_mode_modest">"Умеренное"</string>
     <string name="auto_correction_threshold_mode_aggressive">Активное</string>
     <string name="auto_correction_threshold_mode_very_aggressive">Агрессивное</string>
@@ -92,12 +91,10 @@
     <string name="user_dict_settings_add_shortcut_hint">Быстрая клавиша (необязательно)</string>
     <string name="user_dict_settings_edit_dialog_title">Редактировать слово</string>
     <string name="user_dict_settings_all_languages">Для всех языков</string>
-    <string name="user_dict_settings_more_languages">Другие языки…</string>
     <string name="number_row">Ряд с цифрами</string>
     <string name="number_row_summary">Всегда показывать ряд с цифрами</string>
     <string name="show_hints">Показывать дополнительные символы</string>
     <string name="show_hints_summary">Показывать дополнительные символы для ввода долгим нажатием</string>
-    <string name="prefs_narrow_key_gaps">Увеличенные клавиши</string>
     <string name="prefs_keyboard_height_scale">Масштаб высоты клавиатуры</string>
     <string name="url_detection_title">Обнаружение URL-адресов</string>
     <string name="url_detection_summary">Попытаться обнаружить URL-адреса и схожие конструкции как единое целое</string>
@@ -436,7 +433,6 @@
     <string name="emoji_search_title">Поиск эмодзи</string>
     <string name="search_field_placeholder">Поиск</string>
     <string name="timestamp_description">Вы можете добавить ключ временной метки, используя пользовательскую раскладку с ключом \"timestamp\" или кодом клавиши -10043</string>
-    <string name="ask_later">Спросить позже</string>
     <string name="prefs_bottom_row_scale">Масштаб нижнего ряда</string>
     <string name="toolbar_swipe_down_to_hide_summary">Чтобы закрыть клавиатуру, смахните пальцем вниз по панели инструментов</string>
     <string name="toolbar_swipe_down_to_hide">Скрывать клавиатуру смахиванием</string>

@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">Rahatsız edici olabilecek kelimeleri önerme</string>
     <string name="autocorrect">"Otomatik düzelt"</string>
     <string name="auto_correction_summary">Boşluk tuşu ve noktalama işaretleri yanlış yazılan kelimeleri otomatik düzeltir</string>
-    <string name="auto_correction_threshold_mode_off">"Kapalı"</string>
     <string name="auto_correction_threshold_mode_modest">"Ölçülü"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Geniş ölçekte"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Çok geniş ölçekte"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"İsteğe bağlı kısayol"</string>
     <string name="user_dict_settings_edit_dialog_title">"Kelimeyi düzenle"</string>
     <string name="user_dict_settings_all_languages">"Tüm diller için"</string>
-    <string name="user_dict_settings_more_languages">"Diğer diller…"</string>
     <string name="settings_category_clipboard_history">Pano geçmişi</string>
     <string name="settings_category_correction">Düzeltmeler</string>
     <string name="settings_category_experimental">Deneysel</string>
@@ -191,7 +189,6 @@
     <string name="main_colors">Yalnızca ana renkleri göster</string>
     <string name="all_colors">Tüm renkleri göster</string>
     <string name="customize_currencies_detail">Ana ve en fazla 6 ikincil para birimi sembolünü boşlukla ayırarak ayarla</string>
-    <string name="prefs_narrow_key_gaps">Anahtar boşluklarını daralt</string>
     <string name="prefs_long_press_symbol_for_numpad">Sayısal tuş takımı için sembol tuşuna uzun bas</string>
     <string name="prefs_bottom_padding_scale">Alt dolgu ölçeği</string>
     <string name="dictionary_link_text">burada</string>
@@ -470,7 +467,6 @@
     <string name="folded">Katlanmış</string>
     <string name="emoji_search_title">Emoji ara</string>
     <string name="search_field_placeholder">Ara</string>
-    <string name="ask_later">Daha sonra sor</string>
     <string name="spell_check_suggestions">Yazım denetleyicisi önerilerini göster</string>
     <string name="spell_check_suggestions_summary">Kırmızı alt çizgili bir kelime seçildiğinde önerileri göster. Uygulamanın varsayılan yazım denetleyicisi olarak ayarlanmasını gerektirir.</string>
 </resources>

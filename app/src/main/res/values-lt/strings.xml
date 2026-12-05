@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Nesiūlyti galimai įžeidžiančių žodžių"</string>
     <string name="autocorrect">"Automatinis taisymas"</string>
     <string name="auto_correction_summary">Tarpas ir skyrybos ženklai automatiškai pataiso kladingus žodžius</string>
-    <string name="auto_correction_threshold_mode_off">"Išjungta"</string>
     <string name="auto_correction_threshold_mode_modest">"Vidutinis"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Atkakliai"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Labai atkakliai"</string>
@@ -91,7 +90,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Pasirenkamasis spartusis klavišas"</string>
     <string name="user_dict_settings_edit_dialog_title">"Redaguoti žodį"</string>
     <string name="user_dict_settings_all_languages">"Visos kalbos"</string>
-    <string name="user_dict_settings_more_languages">"Daugiau kalbų…"</string>
     <string name="select_input_method">"Pasirinkite įvesties metodą"</string>
     <string name="undo">"Anuliuoti"</string>
     <string name="redo">"Grąžinti"</string>
@@ -243,7 +241,6 @@
     <string name="quick_pin_toolbar_keys">Ilgai paspaudus prisegti įrankių juostos mygtuką</string>
     <string name="prefs_long_press_keyboard_to_change_lang">Pakeisti įvesties režimą su tarpo klavišu</string>
     <string name="prefs_long_press_keyboard_to_change_lang_summary">Ilgai paspaudus tarpą atsiras kalbos pasirinkimo meniu</string>
-    <string name="prefs_narrow_key_gaps">Sumažinti klavišų tarpus</string>
     <string name="prefs_keyboard_height_scale">Klaviatūros dydžio keitimas</string>
     <string name="prefs_bottom_padding_scale">Apačios dydžio keitimas</string>
     <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>

@@ -11,7 +11,6 @@
     <string name="user_dict_settings_edit_dialog_title">Beddel awal-a</string>
     <string name="save">Sekles</string>
     <string name="add">Rnu</string>
-    <string name="user_dict_settings_more_languages">Ugar n tutlayin…</string>
     <string name="remove">Kkes</string>
     <string name="subtype_locale">Tutlayt</string>
     <string name="keyboard_layout_set">Anasiw</string>
@@ -111,7 +110,6 @@
     <string name="user_dict_settings_add_weight_value">Taẓayt:</string>
     <string name="layout_phone" tools:keep="@string/layout_phone">Tiliɣri</string>
     <string name="settings_category_additional_keys">Tiqeffalin nniḍen</string>
-    <string name="auto_correction_threshold_mode_off">Sens</string>
     <string name="search_field_placeholder">Nadi</string>
     <string name="version_text">Lqem wis %s</string>
     <string name="user_dict_settings_add_shortcut_hint">Anegzum axetṛan</string>
@@ -135,7 +133,6 @@
     <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Final)</string>
     <string name="auto_user_color">Afran awurman n yini</string>
     <string name="about_github_link">Wali-t deg Github</string>
-    <string name="ask_later">Steqsi-iyi-d ticki</string>
     <string name="add_new_dictionary_title">Rnu amawal seg ufaylu</string>
     <string name="replace_dictionary">Semselsi amawal</string>
     <string name="internal_dictionary_summary">Amawal amatu adigan</string>

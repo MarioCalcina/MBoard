@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Ikke foreslå potensielt støtende ord"</string>
     <string name="autocorrect">"Autokorrektur"</string>
     <string name="auto_correction_summary">"Mellomromstast og skilletegn retter automatisk feilstavede ord"</string>
-    <string name="auto_correction_threshold_mode_off">"Av"</string>
     <string name="auto_correction_threshold_mode_modest">"Moderat"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Omfattende"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Veldig omfattende"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Valgfri snarvei"</string>
     <string name="user_dict_settings_edit_dialog_title">"Rediger ord"</string>
     <string name="user_dict_settings_all_languages">"For alle språk"</string>
-    <string name="user_dict_settings_more_languages">Flere språk…</string>
     <string name="day_night_mode_summary">Utseendet følger systeminnstillingene</string>
     <string name="number_row_summary">Alltid vis tallraden</string>
     <string name="day_night_mode">Automatisk dag-/nattmodus</string>
@@ -216,7 +214,6 @@
     <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Symboler</string>
     <string name="show_popup_hints">Vis funksjonshint</string>
     <string name="show_popup_hints_summary">Vis hint hvis å holde knappen inne utløser tilleggsfunksjonalitet</string>
-    <string name="prefs_narrow_key_gaps">Smale tastemellomrom</string>
     <string name="subtype_xdq">Kaitag</string>
     <string name="toolbar_keys">Velg verktøylinjetaster</string>
     <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
@@ -449,7 +446,6 @@
     <string name="folded">Sammenfoldet</string>
     <string name="emoji_search_title">Søk etter emoji</string>
     <string name="search_field_placeholder">Søk</string>
-    <string name="ask_later">Spør meg senere</string>
     <string name="spell_check_suggestions_summary">Vis forslag når du velger et ord med rød understreking. Krever at appen er angitt som standard stavekontroll.</string>
     <string name="touchpad_edge_scroll">Kantskrolling på styreflaten</string>
     <string name="touchpad_edge_scroll_description">Ruller automatisk når du skyver fingeren til kanten av tastaturet</string>

@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Доромжилсон үгсийг санал болгохгүй байх"</string>
     <string name="autocorrect">"Авто-залруулга"</string>
     <string name="auto_correction_summary">"Хоосон зай болон цэг таслал нь буруу бичсэн үгсийг автоматаар залруулна"</string>
-    <string name="auto_correction_threshold_mode_off">"Идэвхгүй"</string>
     <string name="auto_correction_threshold_mode_modest">"Хүлээцтэй"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Хүчтэй"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Маш хүчтэй"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Зайлшгүй биш товчилбор"</string>
     <string name="user_dict_settings_edit_dialog_title">"Үг засах"</string>
     <string name="user_dict_settings_all_languages">"Бүх хэлэнд"</string>
-    <string name="user_dict_settings_more_languages">"Өөр хэлүүд…"</string>
     <string name="select_input_method">"Оруулах аргыг сонгоно уу"</string>
     <string name="settings_screen_appearance">"Харагдац"</string>
     <string name="undo">"Буцаах"</string>

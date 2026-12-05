@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Без потенциално обидни думи"</string>
     <string name="autocorrect">"Автоматична поправка"</string>
     <string name="auto_correction_summary">"Клавишът за интервал и пунктуация авт. поправя сгрешени думи"</string>
-    <string name="auto_correction_threshold_mode_off">"Изкл."</string>
     <string name="auto_correction_threshold_mode_modest">"Умерено"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Агресивно"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Много агресивно"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Незадължителен пряк път"</string>
     <string name="user_dict_settings_edit_dialog_title">"Редактиране на дума"</string>
     <string name="user_dict_settings_all_languages">"За всички езици"</string>
-    <string name="user_dict_settings_more_languages">"Още езици…"</string>
     <string name="settings_category_input">въвеждане</string>
     <string name="select_input_method">"Избор на метод на въвеждане"</string>
     <string name="undo">"Отмяна"</string>
@@ -224,7 +222,6 @@
     <string name="page_down" tools:keep="@string/page_down">Страница надолу</string>
     <string name="page_start" tools:keep="@string/page_start">Начало на страницата</string>
     <string name="page_end" tools:keep="@string/page_end">Край на страницата</string>
-    <string name="prefs_narrow_key_gaps">Намаляване на ключовите пропуски</string>
     <string name="prefs_keyboard_height_scale">Скала за височина на клавиатурата</string>
     <string name="prefs_bottom_padding_scale">Скала за долна подложка</string>
     <string name="show_popup_hints_summary">Показване на подсказка, ако продължителното натискане на функционален клавиш отвори изскачащ прозорец</string>
@@ -438,7 +435,6 @@
     <string name="emoji_search_title">Търсене на емотикони</string>
     <string name="search_field_placeholder">Търсене</string>
     <string name="timestamp_description">Можете да добавите ключа за времева маркировка, като използвате персонализирано оформление с ключ „времева маркировка“ или код на ключа -10043</string>
-    <string name="ask_later">Питай ме по-късно</string>
     <string name="prefs_bottom_row_scale">Мащаб на долния ред</string>
     <string name="toolbar_swipe_down_to_hide">Скриване на клавиатурата чрез плъзване</string>
     <string name="toolbar_swipe_down_to_hide_summary">Плъзнете надолу по лентата с инструменти, за да затворите клавиатурата</string>

@@ -42,7 +42,6 @@
     <string name="auto_correction_summary">"Corrige automatiquement l\'orthographe lors d'un appui sur la barre d\'espace ou un signe de ponctuation"</string>
     <string name="more_autocorrect">Correction automatique avancée</string>
     <string name="more_autocorrect_summary">La correction automatique fonctionne même si le champ de saisie ne le demande pas explicitement</string>
-    <string name="auto_correction_threshold_mode_off">"Désactiver"</string>
     <string name="auto_correction_threshold_mode_modest">"Simple"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Forcée"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Très proactive"</string>
@@ -129,7 +128,6 @@ Nouveau dictionnaire:
     <string name="user_dict_settings_add_shortcut_hint">"Raccourci facultatif"</string>
     <string name="user_dict_settings_edit_dialog_title">"Modifier le mot"</string>
     <string name="user_dict_settings_all_languages">"Pour toutes les langues"</string>
-    <string name="user_dict_settings_more_languages">"Plus de langues…"</string>
     <string name="user_dict_word_already_present">Ce mot est déjà présent dans le dictionnaire utilisateur %s. Veuillez en saisir un autre.</string>
     <string name="user_dict_add_word_button">Ajouter un mot</string>
     <string name="spell_checker_service_name">Correcteur orthographique Mboard</string>
@@ -234,7 +232,6 @@ Nouveau dictionnaire:
     <string name="theme_colors_night">Couleurs (mode nuit)</string>
     <string name="key_borders">Bordures des touches</string>
     <string name="day_night_mode">Mode jour/nuit automatique</string>
-    <string name="prefs_narrow_key_gaps">Réduire l\'espace entre les touches</string>
     <string name="show_emoji_key">Touche d\'accès aux émojis</string>
     <string name="settings_category_additional_keys">Touches supplémentaires</string>
     <string name="settings_category_clipboard_history">Historique du presse-papier</string>
@@ -440,7 +437,6 @@ Nouveau dictionnaire:
     <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Touches fonctionnelles (Khipro)</string>
     <string name="emoji_search_title">Rechercher des emojis</string>
     <string name="search_field_placeholder">Rechercher</string>
-    <string name="ask_later">Demandez-moi plus tard</string>
     <string name="timestamp_description">Vous pouvez ajouter la clé d\'horodatage à l\'aide d\'une disposition personnalisée avec la clé « timestamp » ou le code de clé -10043</string>
     <string name="prefs_bottom_row_scale">Échelle de la rangée du bas</string>
     <string name="toolbar_swipe_down_to_hide">Masquer le clavier par balayage</string>

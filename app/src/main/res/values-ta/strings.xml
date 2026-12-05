@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"மனதைப் புண்படுத்தக் கூடிய சொற்களைப் பரிந்துரைக்க வேண்டாம்"</string>
     <string name="autocorrect">"தன்னியக்க திருத்தம்"</string>
     <string name="auto_correction_summary">"ஸ்பேஸ்பாரும், நிறுத்தற்குறிகளும் தவறாக உள்ளிடப்பட்ட வார்த்தைகளை தானாக திருத்தும்"</string>
-    <string name="auto_correction_threshold_mode_off">"ஆஃப்"</string>
     <string name="auto_correction_threshold_mode_modest">"மிதமாக"</string>
     <string name="auto_correction_threshold_mode_aggressive">"தீவிரமாக"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"மிகத் தீவிரமாக"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"விருப்பத்திற்குரிய ஷார்ட்கட்"</string>
     <string name="user_dict_settings_edit_dialog_title">"வார்த்தையைத் திருத்து"</string>
     <string name="user_dict_settings_all_languages">"எல்லா மொழிகளுக்கும்"</string>
-    <string name="user_dict_settings_more_languages">"மேலும் மொழிகள்…"</string>
     <string name="select_input_method">"உள்ளீட்டு முறையைத் தேர்வுசெய்க"</string>
     <string name="undo">"செயல்தவிர்"</string>
     <string name="redo">"மீண்டும்செய்"</string>
@@ -248,7 +246,6 @@
     <string name="prefs_long_press_keyboard_to_change_lang">ச்பேச் கீ மூலம் உள்ளீட்டு முறையை மாற்றவும்</string>
     <string name="prefs_long_press_keyboard_to_change_lang_summary">ச்பேச் விசையை நீண்ட நேரம் அழுத்தினால், உள்ளீட்டு முறை தேர்வு மெனுவைத் தூண்டும்</string>
     <string name="prefs_long_press_symbol_for_numpad">எண்பாடிற்கான சின்னங்கள் விசையை நீண்ட நேரம் அழுத்தவும்</string>
-    <string name="prefs_narrow_key_gaps">குறுகிய முக்கிய இடைவெளிகள்</string>
     <string name="prefs_keyboard_height_scale">விசைப்பலகை உயர அளவு</string>
     <string name="prefs_bottom_padding_scale">கீழே திணிப்பு அளவு</string>
     <string name="prefs_side_padding_scale">பக்க திணிப்பு அளவுகோல்</string>
@@ -439,7 +436,6 @@
     <string name="folded">மடிந்தது</string>
     <string name="emoji_search_title">ஈமோசியைத் தேடு</string>
     <string name="search_field_placeholder">தேடல்</string>
-    <string name="ask_later">பிறகு என்னிடம் கேள்</string>
     <string name="timestamp_description">\'timestamp\' விசை அல்லது முக்கிய குறியீடு -10043 உடன் தனிப்பயன் அமைப்பைப் பயன்படுத்தி நேரமுத்திரை விசையைச் சேர்க்கலாம்</string>
     <string name="custom_punctuation_suggestions">நிறுத்தற்குறி பரிந்துரைகளை அமைக்கவும்</string>
     <string name="prefs_key_gap_scale">முக்கிய இடைவெளி அளவு</string>

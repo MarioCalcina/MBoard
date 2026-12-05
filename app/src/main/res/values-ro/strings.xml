@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Nu se sugerează cuvinte potențial jignitoare"</string>
     <string name="autocorrect">"Autocorectare"</string>
     <string name="auto_correction_summary">"Corectare automată cuvinte prin bară spațiu/semne punctuație"</string>
-    <string name="auto_correction_threshold_mode_off">"Dezactivată"</string>
     <string name="auto_correction_threshold_mode_modest">"Moderată"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Exigentă"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Foarte agresivă"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Comandă rapidă opțională"</string>
     <string name="user_dict_settings_edit_dialog_title">Editează cuvântul</string>
     <string name="user_dict_settings_all_languages">"Pentru toate limbile"</string>
-    <string name="user_dict_settings_more_languages">"Mai multe limbi…"</string>
     <string name="select_input_method">"Alege metoda de introducere de text"</string>
     <string name="settings_screen_appearance">"Aspect"</string>
     <string name="undo">Anulează</string>
@@ -171,7 +169,6 @@
     <string name="down" tools:keep="@string/down">Jos</string>
     <string name="show_popup_hints_summary">Afișează sugestii dacă apăsarea lungă a unei taste declanșează funcționalități suplimentare</string>
     <string name="prefs_long_press_keyboard_to_change_lang">Schimbă metoda de introducere cu tasta spațiu</string>
-    <string name="prefs_narrow_key_gaps">Goluri înguste ale tastelor</string>
     <string name="load_gesture_library_message">Vei avea nevoie de biblioteca pentru „%s”. Bibliotecile incompatibile se pot bloca atunci când utilizezi tastarea prin gesturi.
 \n
 \nAtenție: încărcarea codului extern poate reprezenta un risc de securitate. Utilizează doar o bibliotecă dintr-o sursă în care ai încredere.</string>

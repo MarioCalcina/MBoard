@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Potensial təhqiredici sözlər təklif etməyin"</string>
     <string name="autocorrect">"Avtomatik-korreksiya"</string>
     <string name="auto_correction_summary">"Boşluq və punktuasiya avtomatik yanlış sözləri düzəldir"</string>
-    <string name="auto_correction_threshold_mode_off">"Deaktiv"</string>
     <string name="auto_correction_threshold_mode_modest">"Orta"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Aqressiv"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Çox aqressiv"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Qısayol"</string>
     <string name="user_dict_settings_edit_dialog_title">"Sözü redaktə edin"</string>
     <string name="user_dict_settings_all_languages">"Bütün dillər üçün"</string>
-    <string name="user_dict_settings_more_languages">"Digər dillər…"</string>
     <string name="settings_category_clipboard_history">Mübadilə buferi tarixçəsi</string>
     <string name="spell_checker_service_name">Mboard Yazı Yoxlayıcısı</string>
     <string name="android_spell_checker_settings">Mboard Yazı Yoxlayıcısı Parametrləri</string>

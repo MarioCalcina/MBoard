@@ -32,7 +32,6 @@
     <string name="prefs_block_potentially_offensive_summary">"Nenavrhovať potenciálne urážlivé slová"</string>
     <string name="autocorrect">"Automatické opravy"</string>
     <string name="auto_correction_summary">"Medzerník s klávesom interpunkcie automaticky opraví chybné slovo"</string>
-    <string name="auto_correction_threshold_mode_off">"Vypnuté"</string>
     <string name="auto_correction_threshold_mode_modest">"Mierne"</string>
     <string name="auto_correction_threshold_mode_aggressive">"Agresívne"</string>
     <string name="auto_correction_threshold_mode_very_aggressive">"Veľmi agresívne"</string>
@@ -89,7 +88,6 @@
     <string name="user_dict_settings_add_shortcut_hint">"Voliteľná skratka"</string>
     <string name="user_dict_settings_edit_dialog_title">"Upraviť slovo"</string>
     <string name="user_dict_settings_all_languages">"pre všetky jazyky"</string>
-    <string name="user_dict_settings_more_languages">"Ďalšie jazyky…"</string>
     <string name="enable_clipboard_history_summary">Ak vypnuté, klávesa schránky vloží jej obsah ak sa tam nejaký nachádza</string>
     <string name="clipboard_history_retention_time">Doba zachovania histórie</string>
     <string name="settings_category_clipboard_history">História schránky</string>
@@ -261,7 +259,6 @@
     <string name="prefs_long_press_keyboard_to_change_lang">Zmena spôsobu zadávania pomocou klávesy medzerník</string>
     <string name="prefs_long_press_keyboard_to_change_lang_summary">Dlhé stlačenie medzerníka vyvolá ponuku na výber spôsobu zadávania textu</string>
     <string name="prefs_long_press_symbol_for_numpad">Dlhé stlačenie klávesy so symbolmi pre numerickú klávesnicu</string>
-    <string name="prefs_narrow_key_gaps">Úzke medzery medzi klávesmi</string>
     <string name="prefs_key_gap_scale">Veľkosť medzery medzi klávesmi</string>
     <string name="prefs_keyboard_height_scale">Mierka výšky klávesnice</string>
     <string name="prefs_bottom_padding_scale">Škála spodného vyplnenia</string>
@@ -459,7 +456,6 @@
     <string name="folded">Zložené</string>
     <string name="emoji_search_title">Vyhľadávanie emodži</string>
     <string name="search_field_placeholder">Vyhľadávanie</string>
-    <string name="ask_later">Opýtaj sa ma neskôr</string>
     <string name="spell_check_suggestions">Zobraziť návrhy kontroly pravopisu</string>
     <string name="spell_check_suggestions_summary">Pri výbere slova s červeným podčiarknutím sa zobrazia návrhy. Je potrebné nastaviť aplikáciu ako predvolenú kontrolu pravopisu.</string>
     <string name="layout_dpad" tools:keep="@string/layout_dpad">D-pad</string>
